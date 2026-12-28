@@ -22,7 +22,7 @@ Une implémentation spécifique n’est pas nécessairement une dette technique.
 
 La modularité doit faciliter le changement, pas obliger à l’anticiper. L’objectif est de développer un harness, pas un framework généraliste pour en construire.
 
-Ces six principes validés servent à comparer les architectures candidates en G1. Ils ne prescrivent ni technologie ni infrastructure dédiée.
+Ces six principes validés servent à comparer les architectures candidates en G2. Ils ne prescrivent ni technologie ni infrastructure dédiée.
 
 - **Modularity by design** : séparer les responsabilités et maîtriser les dépendances entre blocs testables, sans exiger que chaque bloc soit remplaçable.
 - **API-first** : exposer les capacités applicatives par des interfaces explicites et indépendantes des clients. Aucune logique métier indispensable ne doit être réservée à la GUI.

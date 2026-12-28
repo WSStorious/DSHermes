@@ -33,7 +33,7 @@ Target native Windows only, without requiring WSL or MSIX. Remote control from o
 
 Scheduled tasks are a product goal, not a first-increment requirement. They may trigger only while the runtime is active, with or without a visible window. This does not authorize automatic recovery of interrupted work. Crash recovery is outside the first-increment requirement.
 
-## Proposed G2 checks — not yet executed
+## Proposed G3 checks — not yet executed
 
 - On native Windows, test the [browser sign-in callback](https://developers.openai.com/siwc/token-sharing-open-source/sign-in) on `127.0.0.1`, including an occupied preferred port, user cancellation and listener cleanup. Check denial of plan access and quota exhaustion without incurring extra charges.
 - Demonstrate a streamed remote turn on the intended plan and a local turn without cloud sign-in. Check actual error reporting and unsupported settings. Switch compatible local endpoints without code changes.
