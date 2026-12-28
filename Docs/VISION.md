@@ -16,10 +16,22 @@ Le système doit rester compréhensible par une petite équipe composée d'un ut
 
 ## Principes directeurs
 
-- **Modularity by design** : responsabilités cohérentes, blocs testables et remplaçables ; pas de plugin, processus ou abstraction systématique.
-- **API-first** : les interfaces clientes consomment les mêmes capacités applicatives ; aucune logique métier indispensable à la seule GUI.
-- **Observability-first** : exposer les états, décisions, métriques et configurations effectives à leur source, sans reconstruire systématiquement le fonctionnement à partir de logs.
-- **Configuration-first** : les réglages réellement supportés sont explicites, validés et traçables ; éviter les constantes cachées et les comportements implicites.
+Ces six principes validés servent à comparer les architectures candidates en G1. Ils ne prescrivent ni technologie ni infrastructure dédiée.
+
+- **Modularity by design** : séparer les responsabilités et maîtriser les dépendances entre blocs testables, sans exiger que chaque bloc soit remplaçable.
+- **API-first** : exposer les capacités applicatives par des interfaces explicites et indépendantes des clients. Aucune logique métier indispensable ne doit être réservée à la GUI.
+- **Observability-first** : rendre accessibles à la source les états et configurations effectifs, les décisions, les métriques et les traces d’exécution.
+- **Configuration-first** : rendre les paramètres de fonctionnement pris en charge explicites, accessibles, validés et traçables.
+- **Interopérabilité** : permettre aux composants de collaborer sans imposer de langage, de transport ou de format d’échange.
+- **Extensibilité** : permettre l’ajout ou le remplacement de certaines capacités, notamment par des plugins.
+
+### Garde-fous
+
+- **Observer ne signifie pas tout journaliser.** L’état effectif doit être accessible sans reconstruction systématique à partir des journaux. Les données sensibles doivent rester protégées.
+- **Configurer ne signifie pas tout rendre paramétrable.** L’utilisateur doit pouvoir maîtriser les réglages pertinents sans que chaque détail d’implémentation devienne une option.
+
+### Priorités et contraintes
+
 - Robustesse, maintenabilité et transparence priment sur la vitesse de livraison et la sophistication technique.
 - Windows natif dès la conception ; aucune dépendance obligatoire à WSL ou MSIX envisagée. Le packaging reste à décider.
 
