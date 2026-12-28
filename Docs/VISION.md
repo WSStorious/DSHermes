@@ -16,6 +16,12 @@ Le système doit rester compréhensible par une petite équipe composée d'un ut
 
 ## Principes directeurs
 
+**Règle transversale aux six principes : concevoir pour l’évolution, sans concevoir prématurément pour toutes les éventualités.**
+
+Une implémentation spécifique n’est pas nécessairement une dette technique. Elle le devient notamment lorsqu’elle compromet une évolution nécessaire ou introduit un couplage injustifié.
+
+La modularité doit faciliter le changement, pas obliger à l’anticiper. L’objectif est de développer un harness, pas un framework généraliste pour en construire.
+
 Ces six principes validés servent à comparer les architectures candidates en G1. Ils ne prescrivent ni technologie ni infrastructure dédiée.
 
 - **Modularity by design** : séparer les responsabilités et maîtriser les dépendances entre blocs testables, sans exiger que chaque bloc soit remplaçable.
