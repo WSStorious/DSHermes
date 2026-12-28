@@ -1,0 +1,55 @@
+# DSHermes — Périmètre fonctionnel préparatoire
+
+Statut : exigences de vision et propositions à préciser ; pas de spécification contractuelle validée.
+
+## Entités et séparation des responsabilités
+
+| Entité | Responsabilité | Invariant proposé |
+|---|---|---|
+| Projet | Ressources, workspace, instructions, suivi | Indépendant du profil et de la conversation |
+| Profil | Preset de modèle, outils, instructions, permissions | Réutilisable dans plusieurs conversations |
+| Conversation | Historique, contexte, état d'une interaction | Identité distincte du profil |
+| Instance d'exécution | Travail effectif d'un agent | Configuration effective et périmètre identifiables |
+| Carte Kanban | Mission, dépendances, livrables, validation | La fin du worker ne vaut pas validation du pilote |
+
+Le modèle généraliste reste utilisable sans Kanban ni profil spécialisé. Les profils de type PILOT/CODE sont des spécialisations facultatives de la même architecture.
+
+## Instructions, contexte et mémoire
+
+- Base système concise, principalement statique lorsque cela est compatible avec les besoins fonctionnels ; données dynamiques limitées à ce qui varie réellement.
+- Instructions globales et projet de type AGENTS.md ; SOUL/USER pour les profils spécialisés si nécessaire. Ordre exact, rôles API, héritage et résolution des conflits à spécifier.
+- Séparer historique persistant, contexte envoyé au fournisseur, mémoire durable et ressources projet.
+- Rendre inspectables les injections, leur provenance, leur version et les transformations du contexte, avec protection des secrets.
+- Prévoir une politique explicite de compaction et de reprise. Les décisions et autorisations ne doivent pas être inventées par un résumé.
+- Les mutations de mémoire, skills et instructions suivent une politique d'autorisation ; pas de réécriture autonome implicite.
+
+## Pilotage et délégation
+
+Le pilote définit le périmètre, les livrables et les critères de validation. Les missions simples peuvent rester unitaires ; les missions multi-étapes sont découpées en cartes avec dépendances. Les étapes suivantes restent bloquées jusqu'à validation de la précédente. Le routage modèle/profil est vérifiable avant exécution. Les instances worker ont un contexte et des permissions propres. Les résultats, erreurs, notifications et preuves sont rattachés à la mission.
+
+Les workflows doivent distinguer progression, fin d'exécution, validation technique, acceptation utilisateur et autorisation de publication. À la clôture, la conservation ou suppression des cartes et conversations associées relève d'une décision explicite ; les preuves nécessaires sont préservées avant suppression.
+
+## Modèles et outils
+
+- Providers locaux et distants via adaptateurs ; Strata est une intégration prioritaire envisagée, non une dépendance du noyau.
+- Exposer les capacités réellement supportées : modèle, reasoning, sampling, streaming, annulation, outils et métriques disponibles. Ne pas simuler une capacité absente ni changer silencieusement le routage.
+- Gestion des outils, skills et extensions avec permissions explicites ; MCP à évaluer dans le cahier des charges.
+- Séparer l'exécution des outils potentiellement risqués du processus principal lorsque le risque le justifie. Isolation de processus et sandbox ne sont pas synonymes.
+- Les opérations en lecture seule sont distinguées des mutations. Les autorisations sont bornées ; silence, timeout et clarification ne valent pas consentement. Une restauration est une mutation.
+
+## Interfaces et visibilité
+
+Le harness doit pouvoir fonctionner sans GUI. Une CLI ou un client de test peut exercer les capacités applicatives. La future GUI doit notamment rendre accessibles projets, profils, conversations, Kanban, modèles, paramètres effectifs et états d'exécution. Aucun framework graphique retenu.
+
+Les données observables comprennent au minimum l'identité de l'exécution, son état, ses erreurs, ses transitions, son routage et les métriques effectivement disponibles. Les détails, rétention, niveaux de trace et accès sont à spécifier. Une métrique indisponible ne doit pas être présentée comme zéro.
+
+## Questions à arbitrer avant spécification finale
+
+- Périmètre minimal utile et fonctionnalités différables.
+- Politique exacte d'héritage des instructions, mémoire et contexte.
+- Modèles d'autorisation, authentification des providers et protection des secrets.
+- Sémantique de reprise, annulation, retry, concurrence et persistance.
+- Cycle de vie des extensions, compatibilité des versions, import/export et migration éventuelle.
+- Besoins précis de sandbox Windows et contraintes de distribution.
+
+Aucune migration Hermes ni compatibilité avec ses formats internes n'est présumée nécessaire.
