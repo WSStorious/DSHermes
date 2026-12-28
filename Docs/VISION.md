@@ -1,12 +1,12 @@
 # DSHermes — Vision
 
-**28 décembre 2026 · Cadrage exploratoire · Aucun lancement autorisé**
+**G0 validé · G1 en cours · Développement de production non autorisé**
 
 ## Origine et raison d'être
 
 DSHermes (DeepSeekHermes) serait un harness personnel de travail avec des agents IA, conçu pour des projets longs, des modèles locaux et distants et une orchestration multi-agents maîtrisable. Il répondrait à une difficulté plus fondamentale que le manque de fonctionnalités : pouvoir comprendre, contrôler et maintenir le système qui gouverne les agents.
 
-Hermes reste la solution opérationnelle. DIAG doit d'abord établir si ses problèmes comportementaux peuvent être corrigés durablement et si les modifications survivent raisonnablement aux mises à jour. DSHermes ne serait engagé que sur décision explicite à l'issue de cette évaluation. Il remplacerait alors l'essentiel de la roadmap Hermes, plutôt que de s'y ajouter ; les optimisations Qwen à court terme restent distinctes.
+DIAG a conclu que Hermes en l’état ne répond pas aux besoins. La création de DSHermes est décidée. La [roadmap](ROADMAP.md) distingue cette décision de l’autorisation de développer en G5. Les optimisations Qwen à court terme restent distinctes.
 
 ## Ambition
 
@@ -75,6 +75,6 @@ Aucun développement, fork, migration, choix définitif de framework, langage pa
 - [FUNCTIONAL_SCOPE.md](FUNCTIONAL_SCOPE.md) : périmètre fonctionnel et comportements attendus.
 - [ARCHITECTURE.md](ARCHITECTURE.md) : modèle technique de travail et invariants proposés.
 - [ENGINEERING_AND_VALIDATION.md](ENGINEERING_AND_VALIDATION.md) : méthode de conception, délégation et validation.
-- [DECISIONS_AND_REFERENCES.md](DECISIONS_AND_REFERENCES.md) : décisions, alternatives, incertitudes et condition de lancement.
+- [DECISIONS_AND_REFERENCES.md](DECISIONS_AND_REFERENCES.md) : orientations, alternatives et références.
 
 Ces annexes préparent un futur cahier des charges ; elles ne le remplacent pas et ne constituent pas une autorisation de mise en œuvre.

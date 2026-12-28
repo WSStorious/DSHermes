@@ -2,6 +2,8 @@
 
 Statut : exigences de vision et propositions à préciser ; pas de spécification contractuelle validée.
 
+Pour les arbitrages G1, consulter la [roadmap](ROADMAP.md), [U01 — Conversations](G1/CONVERSATIONS.md) et l’[étude partielle des profils et workspaces](G1/PROFILES_AND_WORKSPACES.md). Les décisions validées priment sur les propositions ci-dessous.
+
 ## Entités et séparation des responsabilités
 
 | Entité | Responsabilité | Invariant proposé |

@@ -1,21 +1,32 @@
 # DSHermes — Decision Gates
 
-The decision to create DSHermes is settled. DIAG concluded that Hermes, as it stands, does not meet the project's needs. G0 does not reopen that decision. The [preliminary dossier](VISION.md) is a working baseline; its statements that launch is conditional on DIAG have been superseded.
+The decision to create DSHermes is settled. DIAG concluded that Hermes, as it stands, does not meet the project's needs. See the [vision](VISION.md) for the guiding principles.
 
 ## Gates
 
 | Gate | Decision | Evidence expected |
 | --- | --- | --- |
 | G0 — Vision, scope, and viability | Is the project justified and the initial scope sustainable? | Priority workflows, exclusions, constraints and major risks. |
-| G1 — Functional specification | What should users be able to do with the finished product? | Representative scenarios, expected behaviors, priorities, constraints, exclusions and open questions. Detail the first increment and architecture-sensitive needs first. |
+| G1 — Functional specification | What should users be able to do with the finished product? | Product-wide inventory, expected behaviors, constraints, exclusions, open questions and a separate delivery scope. |
 | G2 — Architecture | Which architectures and technologies meet these needs and warrant testing? | Responsibilities, boundaries, alternatives, trade-offs and hypotheses for G3. |
 | G3 — Technical feasibility | Which options withstand testing? | Targeted, reproducible experiments, predefined criteria, results and limitations. |
 | G4 — Development preparation | Can the first increment be delegated, integrated and verified? | Scoped requirements, contracts, acceptance criteria, failure scenarios and validation strategy. |
 | G5 — Development authorization | Does the user explicitly authorize implementation, and within what limits? | Version approved at G4, authorized scope, residual risks and stop conditions. Readiness alone is not authorization. |
 
-## Sequencing change
+## G1 — In progress
 
-Start G1 with a representative workday, then compare the resulting use cases with Codex, DeepSeek Harness and Hermes to identify gaps, not to copy their feature lists. Retain [G1.1](G1/EXTERNAL_CONSTRAINTS.md) as a preliminary risk assessment. The former G1.2 inventory of 17 domains is a working hypothesis for G2, not a validated architecture or a functional checklist.
+1. **G1.1 — Complete:** [External constraints](G1/EXTERNAL_CONSTRAINTS.md). Technical checks remain pending at G3.
+2. **G1.2 — Functional inventory:** compare Codex, DeepSeek Harness and Hermes domain by domain. Select useful behavior for the target product, not feature parity or delivery order. The earlier 17-domain architecture sketch is deferred to G2.
+3. **G1.3 — Behavior:** refine interactions and limits alongside the inventory where useful.
+4. **G1.4 — Delivery scope:** prioritize delivery and refine the initial scope against the G0 baseline.
+5. **G1.5 — Coverage:** use representative workdays and cross-domain scenarios to find omissions.
+6. **G1.6 — Review:** submit the evidence for an explicit G1 verdict.
+
+**Checkpoint:** [U01 — Conversations](G1/CONVERSATIONS.md) closed for inventory. Next: U02 — Projects and workspaces. The [profile and workspace study](G1/PROFILES_AND_WORKSPACES.md) remains OPEN / PARTIAL. Revisit permissions before delegation and orphaned directories in U15.
+
+Remaining working inventory: U03 profiles, U04 providers and models, U05 instructions, U06 context and memory, U07 tools and skills, U08 permissions, U09 delegation and Kanban, U10 automation, U11 extensions, U12 supervision and diagnostics, U13 settings, U14 interface and usability, U15 data management.
+
+At each checkpoint, reconcile decisions and explicit deferrals with the issue and Board, check references and repository state, and verify any authorized publication. A missing answer is not approval.
 
 ## Decision rules
 
@@ -37,7 +48,7 @@ Record the verdict, rationale, supporting evidence, and any conditions. Fix only
 
 The user approved G0. The revised sequence preserves this decision and places functional specification before architecture. Production development requires an explicit GO at G5.
 
-- **Initial scope:** Personal use first, with no mandatory migration from Hermes or Codex. A basic chat must work without a project, workspace, Kanban, or model-invoked tools. After a normal client shutdown, the user must be able to continue an investigation in the same conversation without restating the objective, findings, or useful references. Crash recovery and automatic cross-chat context transfer are not required for this increment.
+- **Initial scope:** Personal use first, with no mandatory migration from Hermes or Codex. A basic chat requires no project, manual workspace setup, Kanban or model-invoked tools. After a normal shutdown, the user must be able to continue an investigation in the same conversation without restating the objective, findings, or useful references. Crash recovery and automatic cross-chat context transfer are not required for this increment.
 - **Model access:** The first increment must support a remote OpenAI offering with included quota and local inference via Strata, independently in separate conversations. Cross-provider delegation is a product goal, not a condition for this increment.
 - **Product direction:** Profiles share a functional baseline and may differ in instructions, skills, and permissions. Structured project work is optional. Simple delegation and investigation continuity are reference workflows; a profile does not make an ordinary chat a project. Memory policy and the precise definition of a tool remain open.
 - **Economic risk:** Before substantial investment, establish that a third-party harness can use the intended remote quota offering through a provider-supported access method without separate per-token billing. OAuth is preferred, not required; another method is valid if it reaches the same offering and billing arrangement. If documentation is inconclusive, prioritize a targeted G3 check before committing to the integration.
