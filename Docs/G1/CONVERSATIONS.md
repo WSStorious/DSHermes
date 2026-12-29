@@ -63,6 +63,6 @@ Never delete a project workspace through either dialog, even if it is the active
 
 ## Follow-up and coverage checks
 
-- U02/U08: moving an active chat, unavailable workspaces and permission scope. U09: independently running missions. U14: paste threshold and slash shortcut review.
+- [U02](PROJECTS.md) covers active-chat move restrictions, unavailable folders, additional grants and restoration after project removal. U08: permission enforcement. U09: independently running missions. U14: paste threshold and slash shortcut review.
 - At G1 coverage review, exercise the same queue twice: submit A, queue B and C, then Stop. Neither B nor C runs; Up recalls C then B. Repeat with a blocking outage instead: B and C remain queued even after reconnection.
 - Move a chat from X through its individual workspace to Y. Confirm history is intact and write scope follows the active location. Inspect the individual directory from the deletion dialog and cancel; neither project nor chat data should change.

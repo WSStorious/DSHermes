@@ -22,7 +22,7 @@ The decision to create DSHermes is settled. DIAG concluded that Hermes, as it st
 5. **G1.5 — Coverage:** use representative workdays and cross-domain scenarios to find omissions.
 6. **G1.6 — Review:** submit the evidence for an explicit G1 verdict.
 
-**Checkpoint:** [U01 — Conversations](G1/CONVERSATIONS.md) closed for inventory. Next: U02 — Projects and workspaces. The [profile and workspace study](G1/PROFILES_AND_WORKSPACES.md) remains OPEN / PARTIAL. Revisit permissions before delegation and orphaned directories in U15.
+**Checkpoint:** [U01 — Conversations](G1/CONVERSATIONS.md) and [U02 — Projects and workspaces](G1/PROJECTS.md) closed for inventory. Next: U03 — Profiles. The [profile and workspace study](G1/PROFILES_AND_WORKSPACES.md) remains OPEN / PARTIAL. Revisit permissions before delegation and orphaned directories in U15.
 
 Remaining working inventory: U03 profiles, U04 providers and models, U05 instructions, U06 context and memory, U07 tools and skills, U08 permissions, U09 delegation and Kanban, U10 automation, U11 extensions, U12 supervision and diagnostics, U13 settings, U14 interface and usability, U15 data management.
 

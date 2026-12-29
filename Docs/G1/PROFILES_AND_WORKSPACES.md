@@ -20,9 +20,9 @@ A conversation needs no project or manual workspace setup. The application suppl
 | Attach to Y | Project Y | Y |
 | Detach again | Same individual chat workspace | None |
 
-A chat created outside a project starts in its individual workspace. A direct X-to-Y move is also supported. Paths in this study are illustrative, relative to the user data area, outside the installation directory. The project workspace takes precedence while attached. A missing project directory is not the same as an intentional detachment; failure handling remains open.
+A chat created outside a project starts in its individual workspace. A direct X-to-Y move is also supported. Paths in this study are illustrative, relative to the user data area, outside the installation directory. The project workspace takes precedence while attached. A missing primary directory blocks new turns without detaching the chat. See [U02](PROJECTS.md) for recovery and additional folder grants.
 
-The chat keeps its identity, history, profile, model and permission mode. Moving it does not move files, purge previous project information or grant cumulative access. Under workspace-only write access, the allowed workspace changes from X to the individual directory to Y, never their union. Historical instructions and approvals are not new grants. Changing affiliation during an active turn remains open.
+The chat keeps its identity, history, profile, model and permission mode. Moving it does not move files, purge previous project information or grant cumulative access. Under Workspace Only, the primary workspace changes from X to the individual directory to Y, never their union. Additional folder grants follow the current project. Historical instructions and approvals are not new grants. Block moves while a turn is active or messages are pending.
 
 ## U03 — Profiles
 
@@ -88,9 +88,9 @@ The pilot naming a target does not by itself authorize access. Defaulting to the
 
 ## U08 / U09 — Permissions · DEFERRED
 
-Define the permission selector in U08 before resolving delegation in U09. Read-only, workspace-only write and full access are examples, not an approved list. A functional brief limits what the worker is asked to do; enforceable restrictions limit what it can actually do. A completed turn is not proof of mission acceptance.
+Define the permission selector in U08 before resolving delegation in U09. U02 excludes a global read-only agent mode, including for workers. Read Only remains valid for additional folders. A functional brief limits what the worker is asked to do; enforceable restrictions limit what it can actually do. A completed turn is not proof of mission acceptance.
 
-The open test case is a read-only pilot requesting a project change from a write-capable worker. Compare:
+The earlier read-only pilot example is superseded. The open question is how to handle a mission requesting access beyond the pilot's direct scope. Compare:
 
 | Candidate | Benefit | Risk |
 | --- | --- | --- |
@@ -103,7 +103,7 @@ No candidate is selected. Evaluate whether the user can understand effective rig
 
 ### Revisit before closure
 
-- **U02 / U03:** projectless missions, workspace availability, stable identity, cloning and changes to a profile in use.
+- **U03:** stable identity, cloning and changes to a profile in use, including deletion. Projectless missions remain open under U09.
 - **U08:** default versus ceiling, temporary restrictions, effective access to artifacts and targets, and visibility of the reason for a denial.
 - **U09:** target selection, nested delegation, moves during active work, concurrency and integration of results.
 - **U15:** retention, cleanup, access to past artifacts and preservation of evidence before deletion.
