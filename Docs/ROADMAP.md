@@ -32,6 +32,19 @@ Remaining working inventory: U06 context and memory, U07 tools and skills, U08 p
 
 At each checkpoint, reconcile decisions and explicit deferrals with the issue and Board, check references and repository state, and verify any authorized publication. A missing answer is not approval.
 
+## Technical reconciliation across existing gates
+
+Technical review of the functional inventory is a separate activity, not a new gate. Audit mechanisms where a decision depends on them, rather than investigating every implementation during discovery.
+
+| Phase | Responsibility |
+| --- | --- |
+| G1 | Record intended behavior and unresolved dependencies separately from implementation hypotheses. |
+| G2 | Review documentation and relevant implementations, identify dependencies and compare the evidence against candidate architectures. |
+| G3 | Run targeted, representative experiments where uncertainty still affects a decision. |
+| G4 | Consolidate technically reconciled requirements and make residual limits explicit before development. |
+
+For each reviewed requirement, retain the original decision and reference, evidence and its scope, rationale and affected domains. Record the outcome: **confirmed** by evidence, **reconciled** with revised behavior preserving the need, **rejected** because constraints, risks or cost outweigh the benefit, or **open** pending specific evidence. Submit proposed revisions and exclusions for explicit user arbitration; technical findings alone do not supersede approved decisions.
+
 ## Decision rules
 
 - **GO:** Accept the evidence and decision for the current gate. This does not automatically authorize work on the next gate.

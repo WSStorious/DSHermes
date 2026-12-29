@@ -12,6 +12,14 @@ Automate predictable, repetitive work. Inform users when attention is needed, le
 
 Run an experiment only when its environment is representative enough for the result to inform a real decision. Protocol acceptance is not evidence that a model follows instructions in the full product.
 
+## Separate functional decisions from technical evidence
+
+Define the user need, expected behavior, guarantees and acceptable limits. A functional decision is not proof of feasibility. Do not prescribe an algorithm or assume an external interface to make a requirement appear complete.
+
+If the value of a decision depends on how an external system works, establish that behavior with evidence first. Otherwise keep the dependent question open, name the missing evidence and preserve the underlying need. For example, preferring native compaction does not establish that a provider reports its activation state or threshold.
+
+Use the [roadmap](ROADMAP.md) for technical reconciliation. If a premise changes, revisit every affected decision. Never silently weaken or drop a validated requirement to simplify implementation.
+
 ## Discuss one subject at a time
 
 - Use roadmap identifiers (Gx and Ux) in discussion. Keep GitHub numbers for tracking. Discuss and report in French; write new technical documentation and GitHub tracking in English.
