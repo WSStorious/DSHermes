@@ -1,0 +1,32 @@
+# DSHermes — Glossary
+
+Use this guide to resolve ambiguous terms. Linked domain decisions take precedence. Add distinctions at checkpoints when confusion could change behavior.
+
+## Authority — [U05](G1/INSTRUCTIONS.md) and [U03](G1/PROFILES.md)
+
+| Term | Meaning |
+| --- | --- |
+| Effective permission | What the runtime actually allows, independently of model instructions. |
+| Permission mode | Persistent policy governing access and approvals in a chat. A context reset does not change it. |
+| One-off authorization | User approval for a specific operation, not a standing grant. |
+| Behavioral exception | Explicit user departure from a lower-priority instruction for a particular request. It cannot confer runtime rights. |
+| Effective instructions | Instructions actually sent by DSHermes, not necessarily the latest saved text or a guarantee of model compliance. |
+
+## Continuity — [U01](G1/CONVERSATIONS.md) and [U05](G1/INSTRUCTIONS.md)
+
+| Term | Meaning |
+| --- | --- |
+| Conversation history | Retained exchanges visible to the user. Not everything visible is eligible for model retrieval. |
+| Inference context | Information supplied to the model for a particular request. |
+| Reset | Boundary that discards prior inference context and reloads current instructions without deleting conversational history. |
+| Compaction | Reducing the context needed to continue work. Not a reset or a new source of authority. |
+
+## Execution — [U02](G1/PROJECTS.md), [U03](G1/PROFILES.md) and [U04](G1/PROVIDERS.md)
+
+| Term | Meaning |
+| --- | --- |
+| Profile | Reusable configuration for either Chat or Worker use, not a running agent. |
+| Instance | Individual execution using a profile. Its configuration can be frozen independently of other uses of the same profile. |
+| Mission | Work entrusted to a Worker. Its target does not establish project membership or permissions. |
+| Connection | Configured route to an inference source. Its identity is distinct from a display name or an engine-reported provider ID. |
+| Model selection | Model identifier resolved within its source and connection, not a bare display name or an account. |

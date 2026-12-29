@@ -25,7 +25,7 @@ Attach optional additional folders, including on other drives. Each path has an 
 - Offer an optional project color, not a project icon.
 - An optional project profile preselects the interactive profile for new chats only. Existing and incoming chats keep their profile. If the preferred profile is deleted, notify the user and revert the project default to the generalist without changing other settings. There is no project model override: use the profile default and chat selector.
 - On initial root selection or replacement, create an empty `AGENTS.md` only if absent. **Never overwrite an existing file during setup.** An unreadable file is not absent. Support deliberate editing in DSHermes. Do not initialize files in additional folders. Creating this file may produce an untracked Git entry even with Git integration disabled.
-- Only `AGENTS.md` at the active primary root supplies project instructions. Do not search ancestors, switch instructions when entering subdirectories or inject additional folders' instructions. Reading a file as reference does not give it authority. The working name for global user instructions is `dshermes.md`; U05 owns final naming and precedence.
+- Only `AGENTS.md` at the active primary root supplies project instructions. Do not search ancestors, switch instructions when entering subdirectories or inject additional folders' instructions. Reading a file as reference does not give it authority. Global instructions use `DSHERMES.md`. Workers do not inherit project instructions merely by working on a target.
 
 **Reference only:** Hermes-style next-message prediction is not a requested feature. If reconsidered, assess explicit opt-in and visibility of extra inference and quota usage. This is separate from local input recall.
 
@@ -49,7 +49,7 @@ Commit, push and pull controls are low priority. A subtree filter on a diff does
 | Domain | Follow-up |
 | --- | --- |
 | U03 (resolved) | Preserve history and require explicit [profile replacement](PROFILES.md) before sending. Project fallback only affects new chats. |
-| U05 | Global versus project instruction naming, hierarchy and conflict resolution. |
+| [U05](INSTRUCTIONS.md) (resolved) | Naming and precedence defined; evaluate model adherence under representative conditions. |
 | U08 | Permission selector and enforcement across folder scopes. No global read-only agent mode, including for workers. |
 | U09 | Independent Kanban missions during project changes; revisit isolation only if warranted. |
 | U10 | Prevent scheduled work in hidden projects from escaping user attention. |

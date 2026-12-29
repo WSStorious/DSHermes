@@ -53,7 +53,7 @@ Bundled skills may be disabled but not deleted. Before deleting a user skill, sh
 
 ## Follow-ups and alternatives
 
-- **[U04](PROVIDERS.md):** model selection, reasoning effort and availability resolved for inventory. **U05/U06:** instruction precedence and naming; memory and explicit history retrieval across boundaries. No implicit global model fallback.
+- **[U04](PROVIDERS.md):** model selection, reasoning effort and availability resolved for inventory. **[U05](INSTRUCTIONS.md):** create an empty `SOUL.md` for a blank profile. Missing or unreadable profile instructions block both Chat and Worker starts. **U06:** memory and explicit history retrieval across boundaries. No implicit global model fallback.
 - **U07/U08:** bundled skill editing, updates, forks and versions; permission review, one-off approvals and urgent revocation. No security exception to the freeze has been approved.
 - **U09/U10:** mission participation and interruption failures, assignment recovery, worker storage and target separation; scheduled task lifecycle and hidden projects.
 - **U12/U14/U15:** diagnostics and retention of technical results; reset confirmation and shortcuts; cleanup and orphaned resources.

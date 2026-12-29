@@ -2,7 +2,7 @@
 
 Statut : exigences de vision et propositions à préciser ; pas de spécification contractuelle validée.
 
-Pour les arbitrages G1, consulter la [roadmap](ROADMAP.md), [U01 — Conversations](G1/CONVERSATIONS.md), [U02 — Projects](G1/PROJECTS.md), [U03 — Profiles](G1/PROFILES.md), [U04 — Providers and models](G1/PROVIDERS.md) et l’[étude partielle des profils et workspaces](G1/PROFILES_AND_WORKSPACES.md). Les décisions validées priment sur les propositions ci-dessous.
+Pour les arbitrages G1, consulter la [roadmap](ROADMAP.md), [U01 — Conversations](G1/CONVERSATIONS.md), [U02 — Projects](G1/PROJECTS.md), [U03 — Profiles](G1/PROFILES.md), [U04 — Providers and models](G1/PROVIDERS.md), [U05 — Instructions](G1/INSTRUCTIONS.md) et l’[étude partielle des profils et workspaces](G1/PROFILES_AND_WORKSPACES.md). Les décisions validées priment sur les propositions ci-dessous.
 
 ## Entités et séparation des responsabilités
 
@@ -19,7 +19,7 @@ Le modèle généraliste reste utilisable sans Kanban ni profil spécialisé. Le
 ## Instructions, contexte et mémoire
 
 - Base système concise, principalement statique lorsque cela est compatible avec les besoins fonctionnels ; données dynamiques limitées à ce qui varie réellement.
-- Instructions globales et projet de type AGENTS.md ; SOUL/USER pour les profils spécialisés si nécessaire. Ordre exact, rôles API, héritage et résolution des conflits à spécifier.
+- See [U05](G1/INSTRUCTIONS.md) for global `DSHERMES.md`, profile `SOUL.md`, project `AGENTS.md` and behavioral precedence. API roles remain open.
 - Séparer historique persistant, contexte envoyé au fournisseur, mémoire durable et ressources projet.
 - Rendre inspectables les injections, leur provenance, leur version et les transformations du contexte, avec protection des secrets.
 - Prévoir une politique explicite de compaction et de reprise. Les décisions et autorisations ne doivent pas être inventées par un résumé.

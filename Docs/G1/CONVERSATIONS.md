@@ -41,7 +41,7 @@ Blocking examples include exhausted quota, lost connectivity, an unresponsive lo
 
 ## Reset boundary (U03)
 
-[Profile and reset rules](PROFILES.md) preserve visible history but prevent automatic reuse of prior context. Manual reset discards the queue, not input recall. Changing profiles requires an empty queue and triggers a reset. Both actions are blocked during a turn or active Kanban participation. Rewind is limited to questions after the latest reset. Explicit retrieval is not rewind.
+[Profile and reset rules](PROFILES.md) preserve visible history but prevent automatic reuse of prior context. Manual reset discards the queue, not input recall. Changing profiles requires an empty queue and triggers a reset. Both actions are blocked during a turn or active Kanban participation. Rewind is limited to questions after the latest reset. Explicit retrieval is not rewind. [U05](INSTRUCTIONS.md) excludes technical injection records from conversation retrieval. Reset invalidates behavioral exceptions and one-off approvals, not the chat permission mode.
 
 ## U01.4 — Rewind, branch and duplicate
 

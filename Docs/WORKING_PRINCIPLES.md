@@ -10,6 +10,8 @@ Spend time where it can change a decision. A useful discussion now can prevent e
 
 Automate predictable, repetitive work. Inform users when attention is needed, leave meaningful choices to them and protect against costly or hard-to-reverse consequences. Avoid redundant prompts and recovery workflows when existing controls suffice.
 
+Run an experiment only when its environment is representative enough for the result to inform a real decision. Protocol acceptance is not evidence that a model follows instructions in the full product.
+
 ## Discuss one subject at a time
 
 - Use roadmap identifiers (Gx and Ux) in discussion. Keep GitHub numbers for tracking. Discuss and report in French; write new technical documentation and GitHub tracking in English.
@@ -34,7 +36,7 @@ A checkpoint verifies and consolidates an agreed body of work. Run a checkpoint 
 
 At a checkpoint, within the authorized scope:
 
-- [ ] Reconcile the domain documents, decisions, superseded proposals, exclusions, deferrals and coverage scenarios. Check affected earlier domains and name the next review point for cross-domain questions.
+- [ ] Update the [glossary](GLOSSARY.md) when a distinction affects design. Reconcile the domain documents, decisions, superseded proposals, exclusions, deferrals and coverage scenarios. Check affected earlier domains and name the next review point for cross-domain questions.
 - [ ] Inspect the diff, local links, tables, paths and coverage. Check for secrets, personal paths and private transcripts. Run relevant checks and record failures or limits alongside the evidence.
 - [ ] Reconcile parent and child issues and verify Board status. Keep inventory progress distinct from delivery order and gate approval.
 - [ ] Refresh the handoff with the verified baseline, outstanding questions, next action and authorization boundaries. Verify the resulting diff before publication.
