@@ -8,11 +8,13 @@ The user and agents share responsibility for the quality of the result. The user
 
 Spend time where it can change a decision. A useful discussion now can prevent expensive rework later. Ticket throughput is not a quality measure. Before specifying a mechanism, ask which real workflow needs it and whether existing behavior already covers it. Do not turn a rare failure into a new subsystem without comparing simpler recovery options.
 
+Automate predictable, repetitive work. Inform users when attention is needed, leave meaningful choices to them and protect against costly or hard-to-reverse consequences. Avoid redundant prompts and recovery workflows when existing controls suffice.
+
 ## Discuss one subject at a time
 
 - Use roadmap identifiers (Gx and Ux) in discussion. Keep GitHub numbers for tracking. Discuss and report in French; write new technical documentation and GitHub tracking in English.
 - Establish what is already settled. Distinguish documented behavior, direct observations, hypotheses and proposals. Resolve factual uncertainties from reliable evidence before asking the user.
-- For multiple findings, show a short checklist, update it after each decision and discuss one finding at a time. Group related, independent questions in **one Clarify round of at most five questions**. Ask dependent questions only after their premises are settled. Do not chain questionnaires.
+- During critical review, track findings in a short checklist and resolve them one at a time. During initial exploration, group related, independent questions in **one Clarify round of at most five questions**. Ask dependent questions only after their premises are settled. Do not chain questionnaires.
 - Account for every answer: decided, rejected, open, deferred or not applicable. Surface unanswered questions, requests for explanation and ambiguous answers separately. Answer the requests and discuss ambiguities before moving on. A later choice does not implicitly resolve an earlier request for explanation.
 - Silence is not agreement. A clarification is not an execution mandate. Keep technical compliance, user acceptance, gate verdicts and authorization to act distinct.
 

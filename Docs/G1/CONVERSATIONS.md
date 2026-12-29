@@ -37,7 +37,7 @@
 | Inference cannot continue | Preserve and suspend the queue. Offer retry, proceed to the next message, or clear. Provider recovery alone does not resume work. No silent provider or model switch. |
 | Recoverable tool error or permission denial | Not by itself a reason to suspend the queue. The agent can adapt or ask the user. |
 
-Blocking examples include exhausted quota, lost connectivity, an unresponsive local engine, failed credential renewal, an unavailable model and persistent rate limits or server errors. Retry limits and timeouts belong to U04/U13. Preserving a paused queue after manual Stop is an alternative for future reconsideration, not the chosen behavior.
+Blocking examples include exhausted quota, lost connectivity, an unresponsive local engine, failed credential renewal, an unavailable model and persistent rate limits or server errors. See [U04](PROVIDERS.md) for retry limits, inactivity signals and model switching with a suspended queue. A switch never resumes the queue by itself; a reset discards it. Preserving a paused queue after manual Stop is an alternative for future reconsideration, not the chosen behavior.
 
 ## Reset boundary (U03)
 
