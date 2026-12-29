@@ -72,6 +72,8 @@ Aucun développement, fork, migration, choix définitif de framework, langage pa
 
 ## Documents associés
 
+- [Working principles](WORKING_PRINCIPLES.md): standing collaboration, critical review and checkpoint rules across all phases.
+
 - [FUNCTIONAL_SCOPE.md](FUNCTIONAL_SCOPE.md) : périmètre fonctionnel et comportements attendus.
 - [ARCHITECTURE.md](ARCHITECTURE.md) : modèle technique de travail et invariants proposés.
 - [ENGINEERING_AND_VALIDATION.md](ENGINEERING_AND_VALIDATION.md) : méthode de conception, délégation et validation.

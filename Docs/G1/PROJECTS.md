@@ -48,7 +48,7 @@ Commit, push and pull controls are low priority. A subtree filter on a diff does
 
 | Domain | Follow-up |
 | --- | --- |
-| U03 | Existing chats whose selected profile is deleted. |
+| U03 (resolved) | Preserve history and require explicit [profile replacement](PROFILES.md) before sending. Project fallback only affects new chats. |
 | U05 | Global versus project instruction naming, hierarchy and conflict resolution. |
 | U08 | Permission selector and enforcement across folder scopes. No global read-only agent mode, including for workers. |
 | U09 | Independent Kanban missions during project changes; revisit isolation only if warranted. |

@@ -1,5 +1,7 @@
 # DSHermes — Decision Gates
 
+Read the [working principles](WORKING_PRINCIPLES.md) before resuming a domain or reviewing a gate.
+
 The decision to create DSHermes is settled. DIAG concluded that Hermes, as it stands, does not meet the project's needs. See the [vision](VISION.md) for the guiding principles.
 
 ## Gates
@@ -22,9 +24,11 @@ The decision to create DSHermes is settled. DIAG concluded that Hermes, as it st
 5. **G1.5 — Coverage:** use representative workdays and cross-domain scenarios to find omissions.
 6. **G1.6 — Review:** submit the evidence for an explicit G1 verdict.
 
-**Checkpoint:** [U01 — Conversations](G1/CONVERSATIONS.md) and [U02 — Projects and workspaces](G1/PROJECTS.md) closed for inventory. Next: U03 — Profiles. The [profile and workspace study](G1/PROFILES_AND_WORKSPACES.md) remains OPEN / PARTIAL. Revisit permissions before delegation and orphaned directories in U15.
+**Checkpoint:** [U01 — Conversations](G1/CONVERSATIONS.md), [U02 — Projects and workspaces](G1/PROJECTS.md) and [U03 — Agent profiles](G1/PROFILES.md) closed for inventory. Next: U04 — Providers and models. The [profile and workspace study](G1/PROFILES_AND_WORKSPACES.md) remains OPEN / PARTIAL. Revisit permissions before delegation and orphaned directories in U15.
 
-Remaining working inventory: U03 profiles, U04 providers and models, U05 instructions, U06 context and memory, U07 tools and skills, U08 permissions, U09 delegation and Kanban, U10 automation, U11 extensions, U12 supervision and diagnostics, U13 settings, U14 interface and usability, U15 data management.
+**Cross-domain stability (U03):** No configuration change takes effect on an instance during a turn or participation in any active Kanban mission, including waiting. Other instances remain independent. Stop remains available.
+
+Remaining working inventory: U04 providers and models, U05 instructions, U06 context and memory, U07 tools and skills, U08 permissions, U09 delegation and Kanban, U10 automation, U11 extensions, U12 supervision and diagnostics, U13 settings, U14 interface and usability, U15 data management.
 
 At each checkpoint, reconcile decisions and explicit deferrals with the issue and Board, check references and repository state, and verify any authorized publication. A missing answer is not approval.
 

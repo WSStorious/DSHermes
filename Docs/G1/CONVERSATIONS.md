@@ -39,6 +39,10 @@
 
 Blocking examples include exhausted quota, lost connectivity, an unresponsive local engine, failed credential renewal, an unavailable model and persistent rate limits or server errors. Retry limits and timeouts belong to U04/U13. Preserving a paused queue after manual Stop is an alternative for future reconsideration, not the chosen behavior.
 
+## Reset boundary (U03)
+
+[Profile and reset rules](PROFILES.md) preserve visible history but prevent automatic reuse of prior context. Manual reset discards the queue, not input recall. Changing profiles requires an empty queue and triggers a reset. Both actions are blocked during a turn or active Kanban participation. Rewind is limited to questions after the latest reset. Explicit retrieval is not rewind.
+
 ## U01.4 — Rewind, branch and duplicate
 
 **Rewind** retains the selected user question, removes later messages from history and active context, then reruns that question in the same conversation against the current workspace. No saved state snapshots, file rollback, response variants or automatic branch. Previous external effects remain; a rerun does not grant permission to repeat them.

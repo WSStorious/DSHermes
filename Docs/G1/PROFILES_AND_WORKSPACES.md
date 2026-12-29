@@ -24,30 +24,9 @@ A chat created outside a project starts in its individual workspace. A direct X-
 
 The chat keeps its identity, history, profile, model and permission mode. Moving it does not move files, purge previous project information or grant cumulative access. Under Workspace Only, the primary workspace changes from X to the individual directory to Y, never their union. Additional folder grants follow the current project. Historical instructions and approvals are not new grants. Block moves while a turn is active or messages are pending.
 
-## U03 — Profiles
+## U03 — Profiles · VALIDATED for inventory
 
-### Common behavior · VALIDATED
-
-A profile is a reusable configuration, not a conversation, project or running instance. Common system instructions are independent of profiles. A customizable generalist profile is selected by default without setup. Selecting a specialist replaces the generalist; it does not inherit the generalist's instructions. Returning to the default selects that profile again. All profiles share a functional baseline, not necessarily identical tools, skills or permissions.
-
-Several chats in one project may use different profiles and share the project's instructions without sharing their chat histories. A pilot can answer an informal question without activating a project workflow. Changing profiles in place is desirable, not mandatory. Session recreation remains possible. Context transfer, instruction precedence and memory inheritance are not settled. Per-chat memory settings with profile defaults remain a candidate only.
-
-### Proposed profile usage rules · OPEN / PARTIAL
-
-The working model uses an exclusive eligibility flag. It controls where a profile can be selected, not the underlying execution engine. The names below describe behavior, not a configuration schema.
-
-| Property | Interactive profile | Worker profile |
-| --- | --- | --- |
-| `IS_A_WORKER` | `False` | `True` |
-| Selectable in a user chat, with or without a project | Yes | No |
-| Selectable as Kanban assignee | No | Yes |
-| `BASE_MODEL` | Conversation default, overridable in chat | Required for the worker |
-| `BASE_PERMISSION` | Default permission mode | Reference mode; whether it is a ceiling remains open |
-| Profile-owned work area under the preferred option | None | Persistent worker area |
-
-The ability to assign work is distinct from eligibility to receive it. A pilot can delegate without being a worker. Cloning a conversational profile into a worker variant would allow different instructions, model and permissions without exposing the worker in the chat picker. Clone semantics, shared resources and handling of existing assignments after a profile change remain open. No hybrid mode is required by the current proposal.
-
-Profile resources (instructions, skills, settings and possible memory) are not working files. The reason to retain a worker work area is to preserve intermediate work without cluttering the project, not simply to store profile configuration.
+[Agent profiles](PROFILES.md) supersedes the earlier eligibility and cloning proposals. Profile configuration is distinct from working files. The worker-area alternatives below concern intermediate artifacts, not storage of profile settings. A Chat profile can delegate without being a Worker.
 
 ## U09 — Worker workspaces · OPEN / PARTIAL
 
@@ -103,7 +82,7 @@ No candidate is selected. Evaluate whether the user can understand effective rig
 
 ### Revisit before closure
 
-- **U03:** stable identity, cloning and changes to a profile in use, including deletion. Projectless missions remain open under U09.
+- **U09:** projectless missions, interruption failures and unfinished assignments after a deletion request.
 - **U08:** default versus ceiling, temporary restrictions, effective access to artifacts and targets, and visibility of the reason for a denial.
 - **U09:** target selection, nested delegation, moves during active work, concurrency and integration of results.
 - **U15:** retention, cleanup, access to past artifacts and preservation of evidence before deletion.
