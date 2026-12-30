@@ -24,11 +24,11 @@ The decision to create DSHermes is settled. DIAG concluded that Hermes, as it st
 5. **G1.5 — Coverage:** use representative workdays and cross-domain scenarios to find omissions.
 6. **G1.6 — Review:** submit the evidence for an explicit G1 verdict.
 
-**Checkpoint:** [U01 — Conversations](G1/CONVERSATIONS.md), [U02 — Projects and workspaces](G1/PROJECTS.md), [U03 — Agent profiles](G1/PROFILES.md), [U04 — Providers and models](G1/PROVIDERS.md) and [U05 — Instructions](G1/INSTRUCTIONS.md) closed for inventory. Next: U06 — Context and memory. See the [glossary](GLOSSARY.md). The [profile and workspace study](G1/PROFILES_AND_WORKSPACES.md) remains OPEN / PARTIAL. Revisit permissions before delegation and orphaned directories in U15.
+**Checkpoint:** [U01 — Conversations](G1/CONVERSATIONS.md), [U02 — Projects and workspaces](G1/PROJECTS.md), [U03 — Agent profiles](G1/PROFILES.md), [U04 — Providers and models](G1/PROVIDERS.md) [U05 — Instructions](G1/INSTRUCTIONS.md) and [U06 — Context and memory](G1/CONTEXT_AND_MEMORY.md) closed for inventory. Next: U07 — Tools and skills. See the [glossary](GLOSSARY.md). The [profile and workspace study](G1/PROFILES_AND_WORKSPACES.md) remains OPEN / PARTIAL. Revisit permissions before delegation and orphaned directories in U15.
 
 **Cross-domain stability (U03):** No configuration change takes effect on an instance during a turn or participation in any active Kanban mission, including waiting. Other instances remain independent. Stop remains available.
 
-Remaining working inventory: U06 context and memory, U07 tools and skills, U08 permissions, U09 delegation and Kanban, U10 automation, U11 extensions, U12 supervision and diagnostics, U13 settings, U14 interface and usability, U15 data management.
+Remaining working inventory: U07 tools and skills, U08 permissions, U09 delegation and Kanban, U10 automation, U11 extensions, U12 supervision and diagnostics, U13 settings, U14 interface and usability, U15 data management.
 
 At each checkpoint, reconcile decisions and explicit deferrals with the issue and Board, check references and repository state, and verify any authorized publication. A missing answer is not approval.
 
@@ -58,7 +58,7 @@ Record the verdict, rationale, supporting evidence, and any conditions. Fix only
 - A project provides its own `AGENTS.md`; conversations in the same project can select different agent profiles. Hermes BotMode is a usage reference, not a compatibility requirement.
 - Changing profiles without recreating a session is preferable, not required. Complexity and maintenance costs must justify it.
 - A pilot can assign Kanban work to a worker profile without creating or managing a separate visible worker chat. Internal session mechanics are not prescribed.
-- Memory and inheritance policy remain open. Per-chat settings with profile defaults are an option, not a requirement.
+- Historical position, superseded by U06: memory and inheritance policy remained open. Per-chat settings with profile defaults are an option, not a requirement.
 - No production development is authorized during G0.
 
 ## G0 verdict — GO
@@ -67,6 +67,6 @@ The user approved G0. The revised sequence preserves this decision and places fu
 
 - **Initial scope:** Personal use first, with no mandatory migration from Hermes or Codex. A basic chat requires no project, manual workspace setup, Kanban or model-invoked tools. After a normal shutdown, the user must be able to continue an investigation in the same conversation without restating the objective, findings, or useful references. Crash recovery and automatic cross-chat context transfer are not required for this increment.
 - **Model access:** The first increment must support a remote OpenAI offering with included quota and local inference via Strata, independently in separate conversations. Cross-provider delegation is a product goal, not a condition for this increment.
-- **Product direction:** Profiles share a functional baseline and may differ in instructions, skills, and permissions. Structured project work is optional. Simple delegation and investigation continuity are reference workflows; a profile does not make an ordinary chat a project. Memory policy and the precise definition of a tool remain open.
+- **Product direction:** Profiles share a functional baseline and may differ in instructions, skills, and permissions. Structured project work is optional. Simple delegation and investigation continuity are reference workflows; a profile does not make an ordinary chat a project. U06 now defines memory policy; tool definition remains open for U07.
 - **Economic risk:** Before substantial investment, establish that a third-party harness can use the intended remote quota offering through a provider-supported access method without separate per-token billing. OAuth is preferred, not required; another method is valid if it reaches the same offering and billing arrangement. If documentation is inconclusive, prioritize a targeted G3 check before committing to the integration.
 - **G2 architecture risk:** Keep the first increment simple without blocking later integration of profiles, tools, and orchestration. Compare what each candidate would need to change to add those capabilities. Avoid both a core rewrite and speculative abstractions. Assess the human cost of maintenance and validation and the risk of provider lock-in.

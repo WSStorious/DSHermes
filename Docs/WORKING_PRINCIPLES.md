@@ -38,6 +38,8 @@ Use the [roadmap](ROADMAP.md) for technical reconciliation. If a premise changes
 
 Apply the same discipline to later deliverables, using tests and independent review as appropriate. See [engineering and validation](ENGINEERING_AND_VALIDATION.md). Scale the evidence to the risk, not the number of review rounds.
 
+Surface material contradictions and propose a remedy even when not authorized to implement it. Silence is not a service to the user. Autonomy requires an explicit mandate. Preserve useful native capabilities rather than reducing every integration to the lowest common denominator.
+
 ## Checkpoints and handoffs
 
 A checkpoint verifies and consolidates an agreed body of work. Run a checkpoint at the end of **every Board card**, before marking it Done, regardless of gate boundaries. Additional checkpoints may be agreed separately. An interrupted conversation can require a handoff **before** a checkpoint; identify unfinished work without implying acceptance. Live issue updates never replace a checkpoint.

@@ -19,7 +19,7 @@ Names are unique within each type ignoring case; preserve display case. Chat and
 ## U03.2 — Create, clone and restore
 
 - **Create** keeps only the functioning core. No profile-specific instructions, enabled optional tools or skills, or preselected model. Do not force a customized template on an unrelated agent.
-- **Clone** any profile into either type with a new identity. Copy the specific instructions, tool and skill selections, base model and default permission mode. Show permissions before confirmation. No parent link or subsequent synchronization. Do not infer transfer of credentials, history, approvals or memory from cloning configuration. Memory policy belongs to U06.
+- **Clone** any profile into either type with a new identity. Copy the specific instructions, tool and skill selections, base model and default permission mode. Show permissions before confirmation. No parent link or subsequent synchronization. Do not infer transfer of credentials, history, approvals or memory from cloning configuration. Copy only applicable memory settings, never notes. Workers have no memory.
 - **Default** is a usable Chat profile supplied at first use. Customize it, clone it or restore it, but never rename or delete it. It is a user-owned starting point, not a global configuration layer. This avoids dynamic inheritance and a separate template manager.
 - **Restore Default** requires confirmation. Restore the shipped configuration in both directions: remove additions from the selection and reinstate removed defaults. Do not delete library resources or modify clones. Apply ordinary profile edit rules to existing chats. If bundled skills are missing, restore what is available, identify missing skills and advise verification or reinstallation. No automatic download or repair. The initial selection is not yet specified.
 
@@ -53,7 +53,7 @@ Bundled skills may be disabled but not deleted. Before deleting a user skill, sh
 
 ## Follow-ups and alternatives
 
-- **[U04](PROVIDERS.md):** model selection, reasoning effort and availability resolved for inventory. **[U05](INSTRUCTIONS.md):** create an empty `SOUL.md` for a blank profile. Missing or unreadable profile instructions block both Chat and Worker starts. **U06:** memory and explicit history retrieval across boundaries. No implicit global model fallback.
+- **[U04](PROVIDERS.md):** model selection, reasoning effort and availability resolved for inventory. **[U05](INSTRUCTIONS.md):** create an empty `SOUL.md` for a blank profile. Missing or unreadable profile instructions block both Chat and Worker starts. **[U06](CONTEXT_AND_MEMORY.md):** select chat or profile notes without migration; a reset does not delete notes. No implicit global model fallback.
 - **U07/U08:** bundled skill editing, updates, forks and versions; permission review, one-off approvals and urgent revocation. No security exception to the freeze has been approved.
 - **U09/U10:** mission participation and interruption failures, assignment recovery, worker storage and target separation; scheduled task lifecycle and hidden projects.
 - **U12/U14/U15:** diagnostics and retention of technical results; reset confirmation and shortcuts; cleanup and orphaned resources.

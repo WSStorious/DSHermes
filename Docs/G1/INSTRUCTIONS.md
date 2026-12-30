@@ -2,6 +2,8 @@
 
 Validated for G1.2 inventory. These are product requirements, not instructions for agents reading this repository. See the [glossary](../GLOSSARY.md) and [roadmap](../ROADMAP.md).
 
+SYS requires agents to surface material contradictions and propose a resolution even without authority to act. A proposal is not permission. [U06](CONTEXT_AND_MEMORY.md) notes cannot override instructions.
+
 ## U05.1 — Sources and scope
 
 | Source | Applies to | Purpose |
@@ -38,7 +40,7 @@ A new injection replaces the preceding visible version for that source. Do not r
 
 ## Open work and evidence
 
-- U06/U08: preserve authorization scope across compaction, define evidence and runtime confirmation. U09: pilot-to-Worker briefing and authorization boundaries.
+- U08: enforce U06 boundaries, preserve authorization scope across compaction, define evidence and runtime confirmation. U09: pilot-to-Worker briefing and authorization boundaries.
 - U12/U15: diagnostic access, confidentiality, retention and deletion of historical injections. U14: low-priority global and profile editors in settings and profiles, with placeholders; direct editing remains available.
 - G3: verify protocol limitations only where decision-relevant. G4: prepare evaluation criteria. During development, assess actual model adherence with representative injection, tools, memory and compaction. Behavioral adjustments do not change runtime restrictions.
 

@@ -29,7 +29,7 @@ No extra global or custom-endpoint effort preference. With no override, leave th
 
 Respect the [instance freeze](../ROADMAP.md). Within a source retain context. Before transferring to another source, ask whether to retain context or reset; allow cancellation. No separate privacy prompt. Switching while a queue is suspended preserves it without resuming. Choosing reset applies the full U03 reset rules, including discarding the queue but keeping input recall.
 
-Allow a switch to a smaller window. Warn before sending and keep the warning until the context fits. Let the user compact, reset or switch again. No silent truncation or automatic compaction specifically for switching. This supersedes earlier compaction-first proposals. Ordinary compaction and recovery when the target cannot process the old context belong to U06.
+Allow a switch to a smaller window. Warn before sending and keep the warning until the context fits. Let the user compact, reset or switch again. No silent truncation or automatic compaction specifically for switching. This supersedes earlier compaction-first proposals. Ordinary compaction and recovery when the target cannot process the old context follow [U06](CONTEXT_AND_MEMORY.md).
 
 ### Capability changes
 
@@ -58,6 +58,6 @@ Distinguish transport activity from actual progress. Reference thresholds: show 
 
 ## Follow-ups and G1.5 coverage
 
-- U06: ordinary compaction, oversized contexts and native engine interaction. U09: mission suspension and resumption. U13: configurable timing and retry settings.
+- U06: preserve native capabilities; [route-specific mechanics](COMPACTION_EVIDENCE.md) require later evidence. U09: mission suspension and resumption. U13: configurable timing and retry settings.
 - G2/G3: qualify error codes, stream events, provider identity, capability reporting and reliable evidence of model removal. G3: verify plan eligibility, quota attribution, credit visibility and control before relying on them.
 - Exercise account replacement with retained and invalid IDs; duplicate model names across endpoints; switching with a suspended queue and a smaller window; Stop during backoff versus retry exhaustion; heartbeat-only streams versus long productive inference; quota exhaustion with dependent and independent workers.

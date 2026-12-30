@@ -23,7 +23,7 @@ Le modèle généraliste reste utilisable sans Kanban ni profil spécialisé. Le
 - Séparer historique persistant, contexte envoyé au fournisseur, mémoire durable et ressources projet.
 - Rendre inspectables les injections, leur provenance, leur version et les transformations du contexte, avec protection des secrets.
 - Prévoir une politique explicite de compaction et de reprise. Les décisions et autorisations ne doivent pas être inventées par un résumé.
-- Les mutations de mémoire, skills et instructions suivent une politique d'autorisation ; pas de réécriture autonome implicite.
+- Apply [U06](G1/CONTEXT_AND_MEMORY.md) to notes: only scoped individual additions permit agent initiative without prior approval. Skills and instructions retain separate authorization rules.
 
 ## Pilotage et délégation
 
@@ -48,7 +48,7 @@ Les données observables comprennent au minimum l'identité de l'exécution, son
 ## Questions à arbitrer avant spécification finale
 
 - Périmètre minimal utile et fonctionnalités différables.
-- Politique exacte d'héritage des instructions, mémoire et contexte.
+- Technical enforcement of U05 instruction and U06 context and memory boundaries.
 - Modèles d'autorisation, authentification des providers et protection des secrets.
 - Sémantique de reprise, annulation, retry, concurrence et persistance.
 - Cycle de vie des extensions, compatibilité des versions, import/export et migration éventuelle.

@@ -30,3 +30,7 @@ Use this guide to resolve ambiguous terms. Linked domain decisions take preceden
 | Mission | Work entrusted to a Worker. Its target does not establish project membership or permissions. |
 | Connection | Configured route to an inference source. Its identity is distinct from a display name or an engine-reported provider ID. |
 | Model selection | Model identifier resolved within its source and connection, not a bare display name or an account. |
+| Context | Material available to the model for one request, distinct from recorded history and cumulative usage. |
+| Compaction | Reducing active context while retaining history, without changing authority. |
+| Individual memory | Optional notes belonging to a chat, not its current pilot. |
+| Persistent memory | Optional notes belonging to an interactive profile across chats, used instead of individual memory. |
