@@ -33,6 +33,8 @@ Ces six principes validés servent à comparer les architectures candidates en G
 
 ### Garde-fous
 
+Provide an optimized reference setup without forcing users to abandon existing environments. Support user-configured alternatives without promising automatic integration or maintenance for every service. See [U07](G1/TOOLS_AND_SKILLS.md).
+
 - **Observer ne signifie pas tout journaliser.** L’état effectif doit être accessible sans reconstruction systématique à partir des journaux. Les données sensibles doivent rester protégées.
 - **Configurer ne signifie pas tout rendre paramétrable.** L’utilisateur doit pouvoir maîtriser les réglages pertinents sans que chaque détail d’implémentation devienne une option.
 

@@ -21,6 +21,13 @@ Use this guide to resolve ambiguous terms. Linked domain decisions take preceden
 | Reset | Boundary that discards prior inference context and reloads current instructions without deleting conversational history. |
 | Compaction | Reducing the context needed to continue work. Not a reset or a new source of authority. |
 
+## Capabilities — [U07](G1/TOOLS_AND_SKILLS.md)
+
+- **Capability:** an expected outcome, not necessarily a dedicated tool.
+- **Tool:** an operation exposed to the agent. Profile selection, current availability and effective permission are distinct.
+- **Skill:** reusable procedural guidance and optional resources, not authority to execute. A fork evolves independently.
+- **Temporary execution state:** reusable working data, distinct from chat history, memory and durable exports.
+
 ## Execution — [U02](G1/PROJECTS.md), [U03](G1/PROFILES.md) and [U04](G1/PROVIDERS.md)
 
 | Term | Meaning |

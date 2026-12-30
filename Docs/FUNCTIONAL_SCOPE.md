@@ -35,7 +35,7 @@ Les workflows doivent distinguer progression, fin d'exécution, validation techn
 
 - Providers locaux et distants via adaptateurs ; Strata est une intégration prioritaire envisagée, non une dépendance du noyau.
 - Exposer les capacités réellement supportées : modèle, reasoning, sampling, streaming, annulation, outils et métriques disponibles. Ne pas simuler une capacité absente ni changer silencieusement le routage.
-- Gestion des outils, skills et extensions avec permissions explicites ; MCP à évaluer dans le cahier des charges.
+- [U07](G1/TOOLS_AND_SKILLS.md) records the operations inventory. Guarantees remain open; permissions belong to U08 and extensions to U11.
 - Séparer l'exécution des outils potentiellement risqués du processus principal lorsque le risque le justifie. Isolation de processus et sandbox ne sont pas synonymes.
 - Les opérations en lecture seule sont distinguées des mutations. Les autorisations sont bornées ; silence, timeout et clarification ne valent pas consentement. Une restauration est une mutation.
 
