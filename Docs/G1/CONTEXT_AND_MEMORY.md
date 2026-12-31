@@ -58,7 +58,7 @@ Archived chats are excluded even when disabled. No product edits through UI, API
 
 ## U06.6 — Isolation and lifecycle
 
-- Workers have context and compaction but **no memory**, controls or manager entries. Neither read-only access nor a disabled Worker selector is required. The pilot briefs the Worker. A note never changes a dispatched mission. If relevant, the pilot comments on the active task. U09 must define when comments reach ongoing work, using Hermes Kanban as a functional reference, not assuming delivery semantics.
+- Workers have context and compaction but **no memory**, controls or manager entries. Neither read-only access nor a disabled Worker selector is required. The pilot briefs the Worker. A note never changes a dispatched mission. Under [U09](DELEGATION.md), the pilot can provide updates during active work by Kanban card comment only. Outside Kanban wait for the specialist’s report.
 - Freeze memory configuration during turns and active Kanban participation, including waiting. Ordinary permitted consultations and note edits remain possible.
 - Clone only applicable settings, never notes. Full chat duplication makes an independent copy of individual notes. For low-priority branches use notes at the split if available, otherwise start empty. Do not create versioning solely for this.
 - Chat deletion concerns its individual notes; profile deletion concerns its persistent notes, never the other owner's data. U15 covers cleanup and confirmation details. Concurrent writers must not silently lose changes.

@@ -55,7 +55,7 @@ Bundled skills may be disabled but not deleted. Before deleting a user skill, sh
 
 - **[U04](PROVIDERS.md):** model selection, reasoning effort and availability resolved for inventory. **[U05](INSTRUCTIONS.md):** create an empty `SOUL.md` for a blank profile. Missing or unreadable profile instructions block both Chat and Worker starts. **[U06](CONTEXT_AND_MEMORY.md):** select chat or profile notes without migration; a reset does not delete notes. No implicit global model fallback.
 - **U07/U08:** GF08 preserves active-instance stability. [U08](PERMISSIONS.md) distinguishes prospective grant revocation from configuration changes. Live mode switching remains unapproved.
-- **U09/U10:** mission participation and interruption failures, assignment recovery, worker storage and target separation; scheduled task lifecycle and hidden projects.
+- [U09](DELEGATION.md) distinguishes direct assignments from resumable Kanban missions. [U10](AUTOMATION.md) separates schedules from projects. The profile deletion rules above still apply.
 - **U12/U14/U15:** diagnostics and retention of technical results; reset confirmation and shortcuts; cleanup and orphaned resources.
 - **G2/G3:** evaluate how to preserve effective content during execution. Prefer direct shared-library use. If necessary, consider synchronized derived copies of required skills only, never a second editable source of truth. Compare synchronization and invalidation costs. Silent worker chats, identifier mappings and version pinning are not requirements.
 

@@ -35,7 +35,7 @@ Les workflows doivent distinguer progression, fin d'exécution, validation techn
 
 - Providers locaux et distants via adaptateurs ; Strata est une intégration prioritaire envisagée, non une dépendance du noyau.
 - Exposer les capacités réellement supportées : modèle, reasoning, sampling, streaming, annulation, outils et métriques disponibles. Ne pas simuler une capacité absente ni changer silencieusement le routage.
-- [U07](G1/TOOLS_AND_SKILLS.md) covers operations, guarantees and individual TODO, Plan and Goal interactions. [U08](G1/PERMISSIONS.md) covers permissions, U09 delegation beyond Kanban, U11 extensions.
+- [U07](G1/TOOLS_AND_SKILLS.md) covers operations, guarantees and individual TODO, Plan and Goal interactions. [U08](G1/PERMISSIONS.md) covers permissions, [U09](G1/DELEGATION.md) covers delegation with and without Kanban. [U10](G1/AUTOMATION.md) is independent of projects. U11 covers extensions.
 - Séparer l'exécution des outils potentiellement risqués du processus principal lorsque le risque le justifie. Isolation de processus et sandbox ne sont pas synonymes.
 - Les opérations en lecture seule sont distinguées des mutations. Les autorisations sont bornées ; silence, timeout et clarification ne valent pas consentement. Une restauration est une mutation.
 

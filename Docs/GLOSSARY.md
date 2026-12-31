@@ -39,7 +39,9 @@ Use this guide to resolve ambiguous terms. Linked domain decisions take preceden
 | --- | --- |
 | Profile | Reusable configuration for either Chat or Worker use, not a running agent. |
 | Instance | Individual execution using a profile. Its configuration can be frozen independently of other uses of the same profile. |
-| Mission | Work entrusted to a Worker. Its target does not establish project membership or permissions. |
+| Direct specialist mission | One assignment outside Kanban. The pilot can follow up after the report. |
+| Kanban mission | One objective organized into cards with dependencies and validation. A target does not establish project membership or permissions. |
+| Automation | A centrally managed task or model-free command with an optional working directory, not a project association. |
 | Connection | Configured route to an inference source. Its identity is distinct from a display name or an engine-reported provider ID. |
 | Model selection | Model identifier resolved within its source and connection, not a bare display name or an account. |
 | Context | Material available to the model for one request, distinct from recorded history and cumulative usage. |

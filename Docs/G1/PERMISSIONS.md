@@ -34,7 +34,7 @@ Identify active isolation and distinguish requested from effective restrictions.
 - **Subagent:** same permissions as the main agent.
 - **Delegation to another profile:** the target profile's own permissions apply, not a ceiling inherited from the pilot. No additional per-mission permission matrix. An N1 pilot may delegate to an N3 Worker. The pilot must communicate the user's constraints and prohibitions in the brief; a refused access request is not automatically a runtime restriction on every profile. Delegation does not erase the user's mandate.
 
-[U09](../ROADMAP.md) covers delegation workflows, target selection and communication, not just Kanban. A profile's permissions do not determine project membership or automatically inject target instructions.
+[U09](DELEGATION.md) covers delegation workflows, target selection and communication, not just Kanban. A profile's permissions do not determine project membership or automatically inject target instructions.
 
 ## U08.8 — Grant lifecycle
 

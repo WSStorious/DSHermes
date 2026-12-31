@@ -28,7 +28,9 @@ The chat keeps its identity, history, profile, model and permission mode. Moving
 
 [Agent profiles](PROFILES.md) supersedes the earlier eligibility and cloning proposals. Profile configuration is distinct from working files. The worker-area alternatives below concern intermediate artifacts, not storage of profile settings. A Chat profile can delegate without being a Worker.
 
-## U09 — Worker workspaces · OPEN / PARTIAL
+## Worker workspaces — design alternatives only
+
+[U09](DELEGATION.md) settles the inventory: projectless use and separate delivery are supported. These storage options are not additional user-facing requirements.
 
 A worker must be able to receive a Kanban mission without the user creating or managing a worker chat. The pilot defines the objective, scope and expected deliverables. The worker may flag useful out-of-scope findings but must not act on them without an expanded mandate.
 
@@ -63,15 +65,15 @@ The pilot naming a target does not by itself authorize access. Defaulting to the
 
 - **Standalone script:** a worker produces and tests a small script and returns it as a deliverable. A project write grant should not be necessary just to return a file. Compare scratch delivery with retained evidence.
 - **Project diagnosis:** keep reproductions, working notes and raw results outside the project. Only the requested fix and agreed deliverables belong at the mission destination.
-- **Two concurrent missions:** the same worker profile serves projects X and Y. Check artifact collisions, unintended access to prior work, and conflicting writes to shared targets. Separate artifact directories do not solve simultaneous edits to the same project file.
+- **Concurrent Kanban cards:** the same Worker profile serves independent steps of one mission when capacity permits. Check artifact collisions, unintended access to prior work, and conflicting writes to shared targets. Separate artifact directories do not solve simultaneous edits to the same project file.
 
 ## U08 / U09 — Permission baseline
 
 [U08](PERMISSIONS.md) supersedes the earlier candidate policies. Subagents use the main agent's permissions. A separate Worker profile uses its own, without a pilot ceiling or a per-mission permission matrix. The pilot conveys user constraints in the brief. Target selection does not grant access. No global read-only agent mode. Completing a turn does not prove mission acceptance.
 
-### Revisit before closure
+### Later design and retention
 
-- **U09:** projectless missions, interruption failures and unfinished assignments after a deletion request.
-- **U09 inventory / post-G3 design:** artifact and target access, denial feedback and the handling of specific grants within the U08 baseline.
-- **U09:** target selection, nested delegation, moves during active work, concurrency and integration of results.
+- **Later design:** interruption failures and unfinished assignments after a deletion request.
+- **Post-G3 design:** artifact and target access, denial feedback and the handling of specific grants within the U08 baseline.
+- **Later design:** target selection, moves during active work and integration of concurrent results.
 - **U15:** retention, cleanup, access to past artifacts and preservation of evidence before deletion.

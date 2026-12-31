@@ -51,8 +51,8 @@ Commit, push and pull controls are low priority. A subtree filter on a diff does
 | U03 (resolved) | Preserve history and require explicit [profile replacement](PROFILES.md) before sending. Project fallback only affects new chats. |
 | [U05](INSTRUCTIONS.md) (resolved) | Naming and precedence defined; evaluate model adherence under representative conditions. |
 | [U08](PERMISSIONS.md) | Additional folders extend access, never cap broader rights. No global read-only agent mode, including for Workers. |
-| U09 | Independent Kanban missions during project changes; revisit isolation only if warranted. |
-| U10 | Prevent scheduled work in hidden projects from escaping user attention. |
+| [U09](DELEGATION.md) | All delegation modes work without a project. A file can be returned separately. |
+| [U10](AUTOMATION.md) | The automation panel is independent of projects, including hidden ones. |
 | U14 | Review Git action controls and make branch-wide consequences clear. |
 
 ## G1.3 coverage scenarios
