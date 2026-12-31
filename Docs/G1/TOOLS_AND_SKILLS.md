@@ -10,7 +10,7 @@ Prefer the existing environment with optional procedural guidance. Specialize wh
 
 ## U07.3 — Local operations
 
-Identifiers below refer to the discovery discussion, not tool names. General capabilities need not be enabled on Default. Permissions remain [U08 work](../ROADMAP.md).
+Identifiers below refer to the discovery discussion, not tool names. General capabilities need not be enabled on Default. See [U08](PERMISSIONS.md) for permissions.
 
 - **A01–09:** read complete or partial text with line numbers, list folders and explore trees, inspect metadata, support different encodings, view images and access non-text documents. Interpretation depends on the active route; no implicit model substitution. **A10.1:** detect intervening changes on demand. **A10.2:** exclude continuous watching initially; revisit only for a concrete U10/U12 use case.
 - **B01–08:** search names, paths and content, regex, filters, include/exclude scopes, surrounding lines, bounded and pageable results, hidden or ignored files subject to permissions. Mark incomplete results. **B09–12:** where available, navigate definitions, references, implementations and symbol documentation. Otherwise use text search and file analysis, disclose material limitations and never claim semantic verification from a text match. No IDE requirement.
@@ -64,9 +64,9 @@ Three independent, complementary capabilities visible to and interactive with th
 - **GF03 — Results.** Distinguish observed, missing, partial and truncated results from verified success. Respect [reset boundaries](PROFILES.md) and [retrieval limits](CONTEXT_AND_MEMORY.md); result retention belongs to U12/U15. A clarification may block when required, or remain pending while independent work proceeds. Silence is never approval.
 - **GF04 — Processes.** Track owned processes by internal lifecycle identifier and PID; verify identity despite PID reuse and never target an unrelated process. Verify actual termination after each attempt, stop on success, allow two additional attempts (three total). On persistent failure notify the user and block only the transition requiring termination, not unrelated chats. Qualify forced shutdown, crashes, descendant cleanup and timing on native Windows in G2/G3.
 - **GF05 — Temporary state.** Retain useful intermediate data across turns, conversation switches and compaction within its original conversation. Distinguish independent services from stateful processing environments. Clearing temporary state does not delete explicit file exports. Apply the lifecycle rules below.
-- **GF06 — Isolation.** Configuration is not proof of confinement. U08 must address unavailable requested isolation, command and script access, folder grants and effective restrictions. Separate process isolation from sandboxing.
+- **GF06 — Isolation.** Configuration is not proof of confinement. See [U08](PERMISSIONS.md) for effective restrictions and unavailable isolation. Separate process isolation from sandboxing.
 - **GF07 — Browser.** Open a dedicated ephemeral session on demand, reuse across turns of the same chat while useful and close when no longer needed. Clear session logins, cookies and browsing data on close. Separately configured credentials are not browser state. U08/U13 own access controls and configuration. User authentication to an inference provider is distinct from agent browsing.
-- **GF08 — Skills.** Apply U07.7 and the U03 per-instance freeze even to shared content. Editing, importing or updating a skill cannot grant authority. Reconcile urgent revocation in U08; no exception to the freeze has been approved.
+- **GF08 — Skills.** Apply U07.7 and the U03 per-instance freeze even to shared content. Editing, importing or updating a skill cannot grant authority. U08 grants are revocable prospectively; this does not authorize hot replacement of active skill content.
 - **GF09 — Availability.** Apply U07.8–9 without predicting compatibility or silently disabling tools based on the model. Distinguish permission denial from unavailability; neither alone suspends an otherwise viable U01 queue. Supervision and presentation belong to U12/U14.
 
 ## Lifecycle reconciliation

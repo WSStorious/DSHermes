@@ -6,9 +6,9 @@
 
 Select an existing local folder, with or without Git. Suggest its name as an editable display name. Renaming the project does not rename the folder. If an active project already uses that primary root, offer to open it rather than create a duplicate. Nested projects are allowed.
 
-A project has one primary working directory. Under Workspace Only, the parent can access descendants, including nested projects. Selecting a child as the root does not grant access to its parent or siblings. Scope follows the active workspace, not the profile.
+A project has one primary working directory. Under Workspace Write (N1), the parent can access descendants, including nested projects. Selecting a child as the root does not grant access to its parent or siblings. Scope follows the active workspace, not the profile.
 
-Attach optional additional folders, including on other drives. Each path has an adjacent **Read Only** (default) or **Read Write** selector. These explicit grants extend file access under Workspace Only, not the working directory or instruction sources. They do not grant access to the rest of the drive. A folder-level read restriction is not a global read-only agent mode.
+Attach optional additional folders, including on other drives. Each path has an adjacent **Read Only** (default) or **Read Write** selector. These explicit grants extend file access under Workspace Write (N1), not the working directory or instruction sources. They do not grant access to the rest of the drive. A folder-level read restriction is not a global read-only agent mode.
 
 ## U02.2 — Moving chats, changing roots and losing access
 
@@ -50,7 +50,7 @@ Commit, push and pull controls are low priority. A subtree filter on a diff does
 | --- | --- |
 | U03 (resolved) | Preserve history and require explicit [profile replacement](PROFILES.md) before sending. Project fallback only affects new chats. |
 | [U05](INSTRUCTIONS.md) (resolved) | Naming and precedence defined; evaluate model adherence under representative conditions. |
-| U08 | Permission selector and enforcement across folder scopes. No global read-only agent mode, including for workers. |
+| [U08](PERMISSIONS.md) | Additional folders extend access, never cap broader rights. No global read-only agent mode, including for Workers. |
 | U09 | Independent Kanban missions during project changes; revisit isolation only if warranted. |
 | U10 | Prevent scheduled work in hidden projects from escaping user attention. |
 | U14 | Review Git action controls and make branch-wide consequences clear. |

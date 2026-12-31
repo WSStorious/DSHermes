@@ -22,7 +22,7 @@ A conversation needs no project or manual workspace setup. The application suppl
 
 A chat created outside a project starts in its individual workspace. A direct X-to-Y move is also supported. Paths in this study are illustrative, relative to the user data area, outside the installation directory. The project workspace takes precedence while attached. A missing primary directory blocks new turns without detaching the chat. See [U02](PROJECTS.md) for recovery and additional folder grants.
 
-The chat keeps its identity, history, profile, model and permission mode. Moving it does not move files, purge previous project information or grant cumulative access. Under Workspace Only, the primary workspace changes from X to the individual directory to Y, never their union. Additional folder grants follow the current project. Historical instructions and approvals are not new grants. Block moves while a turn is active or messages are pending.
+The chat keeps its identity, history, profile, model and permission mode. Moving it does not move files, purge previous project information or grant cumulative access. Under Workspace Write (N1), the primary workspace changes from X to the individual directory to Y, never their union. Additional folder grants follow the current project. Historical instructions and approvals are not new grants. Block moves while a turn is active or messages are pending.
 
 ## U03 — Profiles · VALIDATED for inventory
 
@@ -65,24 +65,13 @@ The pilot naming a target does not by itself authorize access. Defaulting to the
 - **Project diagnosis:** keep reproductions, working notes and raw results outside the project. Only the requested fix and agreed deliverables belong at the mission destination.
 - **Two concurrent missions:** the same worker profile serves projects X and Y. Check artifact collisions, unintended access to prior work, and conflicting writes to shared targets. Separate artifact directories do not solve simultaneous edits to the same project file.
 
-## U08 / U09 — Permissions · DEFERRED
+## U08 / U09 — Permission baseline
 
-Define the permission selector in U08 before resolving delegation in U09. U02 excludes a global read-only agent mode, including for workers. Read Only remains valid for additional folders. A functional brief limits what the worker is asked to do; enforceable restrictions limit what it can actually do. A completed turn is not proof of mission acceptance.
-
-The earlier read-only pilot example is superseded. The open question is how to handle a mission requesting access beyond the pilot's direct scope. Compare:
-
-| Candidate | Benefit | Risk |
-| --- | --- | --- |
-| Cap the worker at the pilot's direct rights | Simple limit on indirect escalation | Prevents deliberate separation of review and implementation |
-| Use the worker's own permission mode and a pilot-defined target | Simple starting point for evaluation | May allow indirect actions the pilot was not authorized to request |
-| Separate direct and delegable rights; constrain by worker rights and mission scope | Can support deliberate delegation without direct write access | More configuration, harder to explain; not an approved policy |
-| Require user approval for a mission-specific increase | Explicit authorization | Repeated approvals may defeat the supervision goal |
-
-No candidate is selected. Evaluate whether the user can understand effective rights before execution, restrict a mission without editing a profile, and prevent implicit escalation. Do not assume filesystem, network and command permissions form a single ordered scale.
+[U08](PERMISSIONS.md) supersedes the earlier candidate policies. Subagents use the main agent's permissions. A separate Worker profile uses its own, without a pilot ceiling or a per-mission permission matrix. The pilot conveys user constraints in the brief. Target selection does not grant access. No global read-only agent mode. Completing a turn does not prove mission acceptance.
 
 ### Revisit before closure
 
 - **U09:** projectless missions, interruption failures and unfinished assignments after a deletion request.
-- **U08:** default versus ceiling, temporary restrictions, effective access to artifacts and targets, and visibility of the reason for a denial.
+- **U09 / G1.3:** artifact and target access, denial feedback and the handling of specific grants within the U08 baseline.
 - **U09:** target selection, nested delegation, moves during active work, concurrency and integration of results.
 - **U15:** retention, cleanup, access to past artifacts and preservation of evidence before deletion.

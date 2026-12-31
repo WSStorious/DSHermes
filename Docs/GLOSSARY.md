@@ -8,6 +8,8 @@ Use this guide to resolve ambiguous terms. Linked domain decisions take preceden
 | --- | --- |
 | Effective permission | What the runtime actually allows, independently of model instructions. |
 | Permission mode | Persistent policy governing access and approvals in a chat. A context reset does not change it. |
+| Chat grant | Additional access or action approval for this conversation. Survives reset and restart, unlike a one-off approval. See [U08](G1/PERMISSIONS.md). |
+| Subagent vs delegated profile | A subagent uses the main agent’s permissions; a separate target profile uses its own. |
 | One-off authorization | User approval for a specific operation, not a standing grant. |
 | Behavioral exception | Explicit user departure from a lower-priority instruction for a particular request. It cannot confer runtime rights. |
 | Effective instructions | Instructions actually sent by DSHermes, not necessarily the latest saved text or a guarantee of model compliance. |
