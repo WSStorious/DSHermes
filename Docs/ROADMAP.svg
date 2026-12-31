@@ -41,7 +41,7 @@
 <rect x="175.0" y="204" width="570" height="86" rx="12" fill="#101b2c"/>
 <rect x="175.0" y="204" width="570" height="86" rx="12" fill="#93a9c5" fill-opacity=".055" stroke="#93a9c5" stroke-width="1.5"/>
 <text x="460" y="231.0" text-anchor="middle" fill="#93a9c5" font-size="18" font-weight="700">G2   /   Étudier les deux stratégies</text>
-<text x="460" y="253.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">État de l’art indépendant → confrontation aux besoins</text>
+<text x="460" y="253.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">DSH Custom et développement de zéro</text>
 <text x="460" y="275.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Comparer les deux bases sur les mêmes critères</text>
 <rect x="175.0" y="322" width="570" height="90" rx="12" fill="#101b2c"/>
 <rect x="175.0" y="322" width="570" height="90" rx="12" fill="#93a9c5" fill-opacity=".055" stroke="#93a9c5" stroke-width="1.5"/>
@@ -60,7 +60,7 @@
 <rect x="22" y="563" width="426" height="878" rx="19" fill="#4be1cb" fill-opacity=".026" stroke="#4be1cb" stroke-opacity=".45" stroke-dasharray="6 5"/>
 <text x="235" y="601" text-anchor="middle" fill="#4be1cb" font-size="22" font-weight="700">A   /   DSH Custom</text>
 <text x="235" y="627" text-anchor="middle" fill="#becde2" font-size="16" font-weight="400">Reprise autonome, sans suivi imposé</text>
-<path d="M235 752V798" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)"/>
+<path d="M235 770V798" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)"/>
 <path d="M235 870V889" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)"/>
 <path d="M235 998V1016" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)"/>
 <path d="M235 1090V1128" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)"/>
@@ -71,12 +71,13 @@
 <rect x="-93" y="-15" width="186" height="26" fill="#101b2c"/>
 <text x="0" y="4" text-anchor="middle" fill="#4be1cb" font-size="14" font-weight="600">BLOC SUIVANT</text>
 </g>
-<rect x="49.0" y="650" width="372" height="102" rx="12" fill="#101b2c"/>
-<rect x="49.0" y="650" width="372" height="102" rx="12" fill="#4be1cb" fill-opacity=".055" stroke="#4be1cb" stroke-width="1.5"/>
+<rect x="49.0" y="650" width="372" height="120" rx="12" fill="#101b2c"/>
+<rect x="49.0" y="650" width="372" height="120" rx="12" fill="#4be1cb" fill-opacity=".055" stroke="#4be1cb" stroke-width="1.5"/>
 <text x="235" y="674.0" text-anchor="middle" fill="#4be1cb" font-size="18" font-weight="700">G4   /   Cadrage transversal</text>
 <text x="235" y="696.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Conserver · adapter · ajouter · retirer</text>
 <text x="235" y="718.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Vérifier l’existant et ses dépendances</text>
 <text x="235" y="740.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Fixer les règles communes aux blocs</text>
+<text x="235" y="760.0" text-anchor="middle" fill="#d7e1ef" font-size="15" font-weight="400">Harness Engineering : étude et confrontation</text>
 <text x="141" y="783" text-anchor="middle" fill="#4be1cb" font-size="13" font-weight="600">G5  /  PAR BLOC</text>
 <rect x="76.0" y="800" width="318" height="70" rx="12" fill="#101b2c"/>
 <rect x="76.0" y="800" width="318" height="70" rx="12" fill="#4be1cb" fill-opacity=".055" stroke="#4be1cb" stroke-width="1.5"/>
@@ -112,7 +113,7 @@
 <rect x="472" y="563" width="426" height="878" rx="19" fill="#bba3ff" fill-opacity=".026" stroke="#bba3ff" stroke-opacity=".45" stroke-dasharray="6 5"/>
 <text x="685" y="601" text-anchor="middle" fill="#bba3ff" font-size="22" font-weight="700">B   /   Développement de zéro</text>
 <text x="685" y="627" text-anchor="middle" fill="#becde2" font-size="16" font-weight="400">Socle propre et bibliothèques choisies</text>
-<path d="M685 752V798" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)"/>
+<path d="M685 770V798" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)"/>
 <path d="M685 870V889" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)"/>
 <path d="M685 998V1016" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)"/>
 <path d="M685 1090V1128" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)"/>
@@ -123,12 +124,13 @@
 <rect x="-93" y="-15" width="186" height="26" fill="#101b2c"/>
 <text x="0" y="4" text-anchor="middle" fill="#bba3ff" font-size="14" font-weight="600">VERSION SUIVANTE</text>
 </g>
-<rect x="499.0" y="650" width="372" height="102" rx="12" fill="#101b2c"/>
-<rect x="499.0" y="650" width="372" height="102" rx="12" fill="#bba3ff" fill-opacity=".055" stroke="#bba3ff" stroke-width="1.5"/>
+<rect x="499.0" y="650" width="372" height="120" rx="12" fill="#101b2c"/>
+<rect x="499.0" y="650" width="372" height="120" rx="12" fill="#bba3ff" fill-opacity=".055" stroke="#bba3ff" stroke-width="1.5"/>
 <text x="685" y="674.0" text-anchor="middle" fill="#bba3ff" font-size="18" font-weight="700">G4   /   Spécifications</text>
 <text x="685" y="696.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Délimiter la première version</text>
 <text x="685" y="718.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Décrire les parcours et les limites</text>
 <text x="685" y="740.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Fixer les critères d’acceptation</text>
+<text x="685" y="760.0" text-anchor="middle" fill="#d7e1ef" font-size="15" font-weight="400">Harness Engineering : étude et confrontation</text>
 <text x="591" y="783" text-anchor="middle" fill="#bba3ff" font-size="13" font-weight="600">PAR VERSION</text>
 <rect x="526.0" y="800" width="318" height="70" rx="12" fill="#101b2c"/>
 <rect x="526.0" y="800" width="318" height="70" rx="12" fill="#bba3ff" fill-opacity=".055" stroke="#bba3ff" stroke-width="1.5"/>

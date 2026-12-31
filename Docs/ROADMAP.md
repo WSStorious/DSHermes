@@ -16,7 +16,7 @@ The decision to create DSHermes is settled. DIAG concluded that Hermes, as it st
 | --- | --- | --- |
 | G0 — Vision | Why build DSHermes? | User needs, initial constraints and guiding principles. |
 | G1 — Functional inventory | What should the finished product let the user do? | Validated capabilities, exclusions and coverage gaps. Not a delivery promise. |
-| G2 — Comparative study | How do the two strategies compare on paper? | Independent research, reconciliation, comparable hypotheses and a paired test plan. No preferred solution. |
+| G2 — Comparative study | How do the two strategies compare on paper? | Comparable hypotheses and a paired test plan. No preferred solution. |
 | G3 — Qualification and verdict | Is either strategy sustainable in practice? | Experiments on both options, measured effort, uncertainties, risks and explicit user verdict. |
 
 ## G1 — In progress
@@ -34,14 +34,12 @@ Remaining working inventory: U09 delegation and orchestration (including subagen
 
 At each checkpoint, reconcile decisions and explicit deferrals with the issue and Board, check references and repository state, and verify any authorized publication. A missing answer is not approval.
 
-## G2 — Independent research and comparative study
+## G2 — Comparative study
 
-1. **G2.1 — Harness Engineering survey:** prepare an extensive, sourced reference independent of DSHermes. Cover tools, context, feedback and execution loops, orchestration, evaluation, reliability, limitations and antipatterns. Compare research, vendor publications, other open-source harnesses and field reports. Separate established practice, emerging approaches, experiments and disputed claims.
-2. **G2.2 — Reconciliation:** only after the survey, map the evidence to the inventory. Identify support, omissions, contradictions, risks and potential revisions. No automatic changes to accepted needs.
-3. **G2.3 — DSH Custom:** assess an independently maintained baseline of DeepSeek Harness. Examine Cordis, plugins, contracts, reuse, removal, dependencies, licenses, build, distribution and maintenance without mandatory upstream synchronization. Do not assume compatibility or savings.
-4. **G2.4 — Greenfield:** assess a new core with explicitly selected libraries. Account for construction, integration, testing, dependencies and maintenance. Do not assume better control or lower lifetime cost.
-5. **G2.5 — Compare:** use the same user workflows, target quality, resource assumptions and criteria. Map state ownership, responsibilities, optional capabilities and authority flows for both. The earlier 17-domain sketch is a hypothesis, not a prescribed architecture.
-6. **G2.6 — Readiness:** document uncertainties and define matched experiments, acceptance criteria and limits before testing. The outcome is a comparison ready for qualification, not a winner.
+1. **G2.1 — DSH Custom:** assess an independently maintained baseline of DeepSeek Harness. Examine Cordis, plugins, contracts, reuse, removal, dependencies, licenses, build, distribution and maintenance without mandatory upstream synchronization. Do not assume compatibility or savings.
+2. **G2.2 — Greenfield:** assess a new core with explicitly selected libraries. Account for construction, integration, testing, dependencies and maintenance. Do not assume better control or lower lifetime cost.
+3. **G2.3 — Compare:** use the same user workflows, target quality, resource assumptions and criteria. Map state ownership, responsibilities, optional capabilities and authority flows for both. The earlier 17-domain sketch is a hypothesis, not a prescribed architecture.
+4. **G2.4 — Readiness:** document uncertainties and define matched experiments, acceptance criteria and limits before testing. The outcome is a comparison ready for qualification, not a winner.
 
 ## G3 — Qualify both options before deciding
 
@@ -53,6 +51,9 @@ The user may select A or B, request further evidence, or find neither viable and
 
 **A/G4 — Cross-cutting scope and gap analysis.** Classify capabilities as keep, adapt, add or remove. Verify retained behavior rather than respecifying it. Establish shared invariants, dependencies, integration boundaries and quality expectations. Evolve independently; change or rewrite core components only for demonstrated needs.
 
+
+1. **A/G4.1 — Harness Engineering survey:** prepare an extensive, sourced reference independent of DSHermes. Cover tools, context, feedback and execution loops, orchestration, evaluation, reliability, limitations and antipatterns. Compare research, vendor publications, other open-source harnesses and field reports. Separate established practice, emerging approaches, experiments and disputed claims.
+2. **A/G4.2 — Reconciliation:** only after the survey, map the evidence to the inventory in light of the retained DSH baseline and proposed changes. Identify support, omissions, contradictions, risks and potential revisions. No automatic changes to accepted needs.
 **A/G5 — Repeat for each change block:**
 
 1. Specify the gap, scope and acceptance criteria.
@@ -64,6 +65,8 @@ The user may select A or B, request further evidence, or find neither viable and
 ## B — Greenfield: iterate by release
 
 - **B/G4 — Functional specification:** bound the first useful version, then specify its workflows, interactions, limits and acceptance criteria. Do not specify the entire future product up front.
+  1. **B/G4.1 — Harness Engineering survey:** prepare an extensive, sourced reference independent of DSHermes. Cover tools, context, feedback and execution loops, orchestration, evaluation, reliability, limitations and antipatterns. Compare research, vendor publications, other open-source harnesses and field reports. Separate established practice, emerging approaches, experiments and disputed claims.
+  2. **B/G4.2 — Reconciliation:** only after the survey, map the evidence to the inventory in light of the greenfield design and first release. Identify support, omissions, contradictions, risks and potential revisions. No automatic changes to accepted needs.
 - **B/G5 ↔ B/G6 — Architecture and user experience:** design foundations, contracts, data ownership and security alongside user journeys and prototypes. Either discipline may reopen a decision in the other. Validate both outputs, not a one-way handoff.
 - **B/G7 — Realization and validation plan:** define increments, dependencies, task boundaries, integration, independent checks, regression, distribution and maintenance.
 - **B/G8 — Explicit authorization:** submit scope, applicable design, prerequisites, risks and stop conditions for user approval. Only then implement, independently verify, obtain acceptance and integrate. Revisit scope and applicable design for the next version; obtain fresh authorization.
