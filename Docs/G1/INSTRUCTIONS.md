@@ -42,9 +42,9 @@ A new injection replaces the preceding visible version for that source. Do not r
 
 - U08: enforce U06 boundaries, preserve authorization scope across compaction, define evidence and runtime confirmation. U09: pilot-to-Worker briefing and authorization boundaries.
 - U12/U15: diagnostic access, confidentiality, retention and deletion of historical injections. U14: low-priority global and profile editors in settings and profiles, with placeholders; direct editing remains available.
-- G3: verify protocol limitations only where decision-relevant. G4: prepare evaluation criteria. During development, assess actual model adherence with representative injection, tools, memory and compaction. Behavioral adjustments do not change runtime restrictions.
+- G3: verify protocol limitations only where decision-relevant. A/G5 or B/G4: prepare evaluation criteria. During development, assess actual model adherence with representative injection, tools, memory and compaction. Behavioral adjustments do not change runtime restrictions.
 
-## G1.5 — Coverage scenarios
+## G1.3 — Coverage scenarios
 
 1. Compare a blank Chat and Worker with empty, missing and unreadable profile files. Confirm a missing project file warns without replacement.
 2. Contrast a conflicting ordinary request with an explicit one-file exception. Compact, reset, then retrieve the old request. Confirm no wider or revived authority.

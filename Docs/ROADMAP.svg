@@ -1,0 +1,164 @@
+<svg font-family="Segoe UI, Arial, sans-serif" width="920" height="1510" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 1510" role="img" aria-label="Tronc commun G0 à G3 puis deux variantes de réalisation">
+<title>DSHermes — Deux trajectoires après qualification</title>
+<defs>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+<path d="M32 0H0V32" fill="none" stroke="#1c2b43"/>
+</pattern>
+<marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#93a9c5"/>
+</marker>
+<marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#4be1cb"/>
+</marker>
+<marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#bba3ff"/>
+</marker>
+<marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#fac875"/>
+</marker>
+<marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#ff98aa"/>
+</marker>
+</defs>
+<rect width="920" height="1510" fill="#070e1c"/>
+<rect width="920" height="1510" fill="url(#grid)"/>
+<path d="M460 63V92" fill="none" stroke="#93a9c5" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M460 172V202" fill="none" stroke="#93a9c5" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M460 290V320" fill="none" stroke="#93a9c5" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M460 412V442" fill="none" stroke="#93a9c5" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M175 368H94Q78 368 78 352V263Q78 247 94 247H173" fill="none" stroke="#fac875" stroke-width="2" stroke-linejoin="round" marker-end="url(#m3)" stroke-dasharray="6 5"/>
+<text x="104" y="297" text-anchor="middle" fill="#fac875" font-size="15" font-weight="600">Preuves</text>
+<text x="107" y="317" text-anchor="middle" fill="#fac875" font-size="15" font-weight="600">à compléter</text>
+<path d="M621 477H661" fill="none" stroke="#ff98aa" stroke-width="2" stroke-linejoin="round" marker-end="url(#m4)"/>
+<rect x="256.0" y="13" width="408" height="50" rx="12" fill="#101b2c"/>
+<rect x="256.0" y="13" width="408" height="50" rx="12" fill="#93a9c5" fill-opacity=".055" stroke="#93a9c5" stroke-width="1.5"/>
+<text x="460" y="44.0" text-anchor="middle" fill="#93a9c5" font-size="18" font-weight="700">G0   ✓   Vision et justification</text>
+<rect x="175.0" y="94" width="570" height="78" rx="12" fill="#101b2c"/>
+<rect x="175.0" y="94" width="570" height="78" rx="12" fill="#4be1cb" fill-opacity=".055" stroke="#4be1cb" stroke-width="1.5"/>
+<text x="460" y="117.0" text-anchor="middle" fill="#4be1cb" font-size="18" font-weight="700">G1   •   Inventaire du produit fini</text>
+<text x="460" y="139.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">U01 à U08 validés  ·  Reprise à U09  ·  Jusqu’à U15</text>
+<text x="460" y="161.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Vérifier la couverture, puis valider les besoins</text>
+<rect x="175.0" y="204" width="570" height="86" rx="12" fill="#101b2c"/>
+<rect x="175.0" y="204" width="570" height="86" rx="12" fill="#93a9c5" fill-opacity=".055" stroke="#93a9c5" stroke-width="1.5"/>
+<text x="460" y="231.0" text-anchor="middle" fill="#93a9c5" font-size="18" font-weight="700">G2   /   Étudier les deux stratégies</text>
+<text x="460" y="253.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">État de l’art indépendant → confrontation aux besoins</text>
+<text x="460" y="275.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Comparer les deux bases sur les mêmes critères</text>
+<rect x="175.0" y="322" width="570" height="90" rx="12" fill="#101b2c"/>
+<rect x="175.0" y="322" width="570" height="90" rx="12" fill="#93a9c5" fill-opacity=".055" stroke="#93a9c5" stroke-width="1.5"/>
+<text x="460" y="351.0" text-anchor="middle" fill="#93a9c5" font-size="18" font-weight="700">G3   /   Tester les deux stratégies</text>
+<text x="460" y="373.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Même travail : développement, maintenance et supervision humaine</text>
+<text x="460" y="395.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Distinguer mesures, estimations et risques résiduels</text>
+<rect x="299.0" y="444" width="322" height="66" rx="12" fill="#101b2c"/>
+<rect x="299.0" y="444" width="322" height="66" rx="12" fill="#fac875" fill-opacity=".055" stroke="#fac875" stroke-width="1.5"/>
+<text x="460" y="472.0" text-anchor="middle" fill="#fac875" font-size="18" font-weight="700">Décision après G3</text>
+<text x="460" y="494.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Quelle voie est soutenable ?</text>
+<rect x="664.0" y="444" width="240" height="66" rx="12" fill="#101b2c"/>
+<rect x="664.0" y="444" width="240" height="66" rx="12" fill="#ff98aa" fill-opacity=".055" stroke="#ff98aa" stroke-width="1.5"/>
+<text x="784" y="472.0" text-anchor="middle" fill="#ff98aa" font-size="18" font-weight="700">Aucune viable</text>
+<text x="784" y="494.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Revoir le périmètre</text>
+<path d="M460 510V536H235V561" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)"/>
+<rect x="22" y="563" width="426" height="878" rx="19" fill="#4be1cb" fill-opacity=".026" stroke="#4be1cb" stroke-opacity=".45" stroke-dasharray="6 5"/>
+<text x="235" y="601" text-anchor="middle" fill="#4be1cb" font-size="22" font-weight="700">A   /   DSH Custom</text>
+<text x="235" y="627" text-anchor="middle" fill="#becde2" font-size="16" font-weight="400">Reprise autonome, sans suivi imposé</text>
+<path d="M235 752V798" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)"/>
+<path d="M235 870V889" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)"/>
+<path d="M235 998V1016" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)"/>
+<path d="M235 1090V1128" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)"/>
+<path d="M235 1200V1238" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)"/>
+<path d="M235 1310V1348" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)"/>
+<path d="M394 1385H424V835H396" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)" stroke-dasharray="6 5"/>
+<g transform="translate(417 1110) rotate(-90)">
+<rect x="-93" y="-15" width="186" height="26" fill="#101b2c"/>
+<text x="0" y="4" text-anchor="middle" fill="#4be1cb" font-size="14" font-weight="600">BLOC SUIVANT</text>
+</g>
+<rect x="49.0" y="650" width="372" height="102" rx="12" fill="#101b2c"/>
+<rect x="49.0" y="650" width="372" height="102" rx="12" fill="#4be1cb" fill-opacity=".055" stroke="#4be1cb" stroke-width="1.5"/>
+<text x="235" y="674.0" text-anchor="middle" fill="#4be1cb" font-size="18" font-weight="700">G4   /   Cadrage transversal</text>
+<text x="235" y="696.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Conserver · adapter · ajouter · retirer</text>
+<text x="235" y="718.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Vérifier l’existant et ses dépendances</text>
+<text x="235" y="740.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Fixer les règles communes aux blocs</text>
+<text x="141" y="783" text-anchor="middle" fill="#4be1cb" font-size="13" font-weight="600">G5  /  PAR BLOC</text>
+<rect x="76.0" y="800" width="318" height="70" rx="12" fill="#101b2c"/>
+<rect x="76.0" y="800" width="318" height="70" rx="12" fill="#4be1cb" fill-opacity=".055" stroke="#4be1cb" stroke-width="1.5"/>
+<text x="235" y="830.0" text-anchor="middle" fill="#4be1cb" font-size="18" font-weight="700">Spécifier le bloc</text>
+<text x="235" y="852.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Écart à traiter et critères</text>
+<path d="M213 944H257" fill="none" stroke="#4be1cb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1)" marker-start="url(#m1)"/>
+<rect x="75.0" y="910" width="136" height="68" rx="12" fill="#101b2c"/>
+<rect x="75.0" y="910" width="136" height="68" rx="12" fill="#4be1cb" fill-opacity=".055" stroke="#4be1cb" stroke-width="1.5"/>
+<text x="143" y="939.0" text-anchor="middle" fill="#4be1cb" font-size="18" font-weight="700">Technique</text>
+<text x="143" y="961.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Conception</text>
+<rect x="259.0" y="910" width="136" height="68" rx="12" fill="#101b2c"/>
+<rect x="259.0" y="910" width="136" height="68" rx="12" fill="#4be1cb" fill-opacity=".055" stroke="#4be1cb" stroke-width="1.5"/>
+<text x="327" y="939.0" text-anchor="middle" fill="#4be1cb" font-size="18" font-weight="700">Ergonomie</text>
+<text x="327" y="961.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Si nécessaire</text>
+<path d="M143 910V890H327V910 M143 978V998H327V978" stroke="#4be1cb" fill="none" stroke-width="2"/>
+<rect x="76.0" y="1018" width="318" height="72" rx="12" fill="#101b2c"/>
+<rect x="76.0" y="1018" width="318" height="72" rx="12" fill="#4be1cb" fill-opacity=".055" stroke="#4be1cb" stroke-width="1.5"/>
+<text x="235" y="1049.0" text-anchor="middle" fill="#4be1cb" font-size="18" font-weight="700">Valider la conception</text>
+<text x="235" y="1071.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Cohérence entre les blocs</text>
+<rect x="76.0" y="1130" width="318" height="70" rx="12" fill="#101b2c"/>
+<rect x="76.0" y="1130" width="318" height="70" rx="12" fill="#fac875" fill-opacity=".055" stroke="#fac875" stroke-width="1.5"/>
+<text x="235" y="1160.0" text-anchor="middle" fill="#fac875" font-size="18" font-weight="700">Autoriser le bloc</text>
+<text x="235" y="1182.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Décision explicite de l’utilisateur</text>
+<rect x="76.0" y="1240" width="318" height="70" rx="12" fill="#101b2c"/>
+<rect x="76.0" y="1240" width="318" height="70" rx="12" fill="#4be1cb" fill-opacity=".055" stroke="#4be1cb" stroke-width="1.5"/>
+<text x="235" y="1270.0" text-anchor="middle" fill="#4be1cb" font-size="18" font-weight="700">Réaliser et vérifier</text>
+<text x="235" y="1292.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Revue indépendante et régression</text>
+<rect x="76.0" y="1350" width="318" height="70" rx="12" fill="#101b2c"/>
+<rect x="76.0" y="1350" width="318" height="70" rx="12" fill="#4be1cb" fill-opacity=".055" stroke="#4be1cb" stroke-width="1.5"/>
+<text x="235" y="1380.0" text-anchor="middle" fill="#4be1cb" font-size="18" font-weight="700">Accepter et intégrer</text>
+<text x="235" y="1402.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Puis réévaluer les priorités</text>
+<path d="M460 510V536H685V561" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)"/>
+<rect x="472" y="563" width="426" height="878" rx="19" fill="#bba3ff" fill-opacity=".026" stroke="#bba3ff" stroke-opacity=".45" stroke-dasharray="6 5"/>
+<text x="685" y="601" text-anchor="middle" fill="#bba3ff" font-size="22" font-weight="700">B   /   Développement de zéro</text>
+<text x="685" y="627" text-anchor="middle" fill="#becde2" font-size="16" font-weight="400">Socle propre et bibliothèques choisies</text>
+<path d="M685 752V798" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)"/>
+<path d="M685 870V889" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)"/>
+<path d="M685 998V1016" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)"/>
+<path d="M685 1090V1128" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)"/>
+<path d="M685 1200V1238" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)"/>
+<path d="M685 1310V1348" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)"/>
+<path d="M844 1385H874V835H846" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)" stroke-dasharray="6 5"/>
+<g transform="translate(867 1110) rotate(-90)">
+<rect x="-93" y="-15" width="186" height="26" fill="#101b2c"/>
+<text x="0" y="4" text-anchor="middle" fill="#bba3ff" font-size="14" font-weight="600">VERSION SUIVANTE</text>
+</g>
+<rect x="499.0" y="650" width="372" height="102" rx="12" fill="#101b2c"/>
+<rect x="499.0" y="650" width="372" height="102" rx="12" fill="#bba3ff" fill-opacity=".055" stroke="#bba3ff" stroke-width="1.5"/>
+<text x="685" y="674.0" text-anchor="middle" fill="#bba3ff" font-size="18" font-weight="700">G4   /   Spécifications</text>
+<text x="685" y="696.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Délimiter la première version</text>
+<text x="685" y="718.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Décrire les parcours et les limites</text>
+<text x="685" y="740.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Fixer les critères d’acceptation</text>
+<text x="591" y="783" text-anchor="middle" fill="#bba3ff" font-size="13" font-weight="600">PAR VERSION</text>
+<rect x="526.0" y="800" width="318" height="70" rx="12" fill="#101b2c"/>
+<rect x="526.0" y="800" width="318" height="70" rx="12" fill="#bba3ff" fill-opacity=".055" stroke="#bba3ff" stroke-width="1.5"/>
+<text x="685" y="830.0" text-anchor="middle" fill="#bba3ff" font-size="18" font-weight="700">Préciser le périmètre</text>
+<text x="685" y="852.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Besoins de la version cible</text>
+<path d="M663 944H707" fill="none" stroke="#bba3ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2)" marker-start="url(#m2)"/>
+<rect x="525.0" y="910" width="136" height="68" rx="12" fill="#101b2c"/>
+<rect x="525.0" y="910" width="136" height="68" rx="12" fill="#bba3ff" fill-opacity=".055" stroke="#bba3ff" stroke-width="1.5"/>
+<text x="593" y="939.0" text-anchor="middle" fill="#bba3ff" font-size="18" font-weight="700">G5</text>
+<text x="593" y="961.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Architecture</text>
+<rect x="709.0" y="910" width="136" height="68" rx="12" fill="#101b2c"/>
+<rect x="709.0" y="910" width="136" height="68" rx="12" fill="#bba3ff" fill-opacity=".055" stroke="#bba3ff" stroke-width="1.5"/>
+<text x="777" y="939.0" text-anchor="middle" fill="#bba3ff" font-size="18" font-weight="700">G6</text>
+<text x="777" y="961.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Ergonomie</text>
+<path d="M593 910V890H777V910 M593 978V998H777V978" stroke="#bba3ff" fill="none" stroke-width="2"/>
+<rect x="526.0" y="1018" width="318" height="72" rx="12" fill="#101b2c"/>
+<rect x="526.0" y="1018" width="318" height="72" rx="12" fill="#bba3ff" fill-opacity=".055" stroke="#bba3ff" stroke-width="1.5"/>
+<text x="685" y="1049.0" text-anchor="middle" fill="#bba3ff" font-size="18" font-weight="700">G7   /   Préparer la réalisation</text>
+<text x="685" y="1071.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Découpage, tests et intégration</text>
+<rect x="526.0" y="1130" width="318" height="70" rx="12" fill="#101b2c"/>
+<rect x="526.0" y="1130" width="318" height="70" rx="12" fill="#fac875" fill-opacity=".055" stroke="#fac875" stroke-width="1.5"/>
+<text x="685" y="1160.0" text-anchor="middle" fill="#fac875" font-size="18" font-weight="700">G8   /   Autoriser la version</text>
+<text x="685" y="1182.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Décision explicite de l’utilisateur</text>
+<rect x="526.0" y="1240" width="318" height="70" rx="12" fill="#101b2c"/>
+<rect x="526.0" y="1240" width="318" height="70" rx="12" fill="#bba3ff" fill-opacity=".055" stroke="#bba3ff" stroke-width="1.5"/>
+<text x="685" y="1270.0" text-anchor="middle" fill="#bba3ff" font-size="18" font-weight="700">Réaliser et vérifier</text>
+<text x="685" y="1292.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Revue indépendante et régression</text>
+<rect x="526.0" y="1350" width="318" height="70" rx="12" fill="#101b2c"/>
+<rect x="526.0" y="1350" width="318" height="70" rx="12" fill="#bba3ff" fill-opacity=".055" stroke="#bba3ff" stroke-width="1.5"/>
+<text x="685" y="1380.0" text-anchor="middle" fill="#bba3ff" font-size="18" font-weight="700">Accepter et intégrer</text>
+<text x="685" y="1402.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Puis réévaluer les priorités</text>
+<text x="460" y="1483" text-anchor="middle" fill="#bdcce1" font-size="16" font-weight="500">↓   Progression             ↔   Ajustements mutuels             ┄→   Nouvelle itération</text>
+</svg>

@@ -6,7 +6,7 @@
 
 DSHermes (DeepSeekHermes) serait un harness personnel de travail avec des agents IA, conçu pour des projets longs, des modèles locaux et distants et une orchestration multi-agents maîtrisable. Il répondrait à une difficulté plus fondamentale que le manque de fonctionnalités : pouvoir comprendre, contrôler et maintenir le système qui gouverne les agents.
 
-DIAG a conclu que Hermes en l’état ne répond pas aux besoins. La création de DSHermes est décidée. La [roadmap](ROADMAP.md) distingue cette décision de l’autorisation de développer en G5. Les optimisations Qwen à court terme restent distinctes.
+DIAG a conclu que Hermes en l’état ne répond pas aux besoins. La création de DSHermes est décidée. La [roadmap](ROADMAP.md) distingue cette décision de l’autorisation de développer (A/G5 ou B/G8). Les optimisations Qwen à court terme restent distinctes.
 
 ## Ambition
 
@@ -53,7 +53,7 @@ Le système doit rendre visibles le modèle effectivement utilisé, les outils d
 
 ## Orientation technique
 
-La préférence actuelle est un développement propre, avec des bibliothèques spécialisées sélectionnées explicitement. Les harness existants servent d'abord de références ; importer des blocs métier ne constitue pas un raccourci par défaut.
+Compare independent adaptation of DeepSeek Harness and greenfield development without a preferred outcome. Both require G3 qualification against the same criteria, including human supervision and maintenance.
 
 Rust est privilégié pour les composants dont les garanties de compilation, la sûreté mémoire, la concurrence ou la maîtrise des ressources apportent un bénéfice réel. Il ne doit pas être imposé à chaque bloc. Les technologies complémentaires restent ouvertes, notamment C# et Python, sous réserve d'un avantage net à l'échelle du système.
 

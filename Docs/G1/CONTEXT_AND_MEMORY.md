@@ -63,7 +63,7 @@ Archived chats are excluded even when disabled. No product edits through UI, API
 - Clone only applicable settings, never notes. Full chat duplication makes an independent copy of individual notes. For low-priority branches use notes at the split if available, otherwise start empty. Do not create versioning solely for this.
 - Chat deletion concerns its individual notes; profile deletion concerns its persistent notes, never the other owner's data. U15 covers cleanup and confirmation details. Concurrent writers must not silently lose changes.
 
-## G1.5 — Scenarios to retain
+## G1.3 — Scenarios to retain
 
 - Compare parallel topics, disabled memory, reset, pilot changes and persistence round trips. Check isolation, explicit history retrieval and independent copies.
 - Exercise repeated compactions, failure at capacity, smaller windows within and across providers, restart without replay and handoff without unused notes.

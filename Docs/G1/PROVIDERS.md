@@ -56,7 +56,7 @@ For Kanban quota exhaustion, preserve progress, notify pilot and user, keep conf
 
 Distinguish transport activity from actual progress. Reference thresholds: show elapsed time at 60 seconds; mark stale at 900 seconds. Neither is a total generation duration limit. Heartbeats and partial SSE frames do not by themselves establish progress. Defer timer reset signals and automatic interruption until protocol behavior is understood.
 
-## Follow-ups and G1.5 coverage
+## Follow-ups and G1.3 coverage
 
 - U06: preserve native capabilities; [route-specific mechanics](COMPACTION_EVIDENCE.md) require later evidence. U09: mission suspension and resumption. U13: configurable timing and retry settings.
 - G2/G3: qualify error codes, stream events, provider identity, capability reporting and reliable evidence of model removal. G3: verify plan eligibility, quota attribution, credit visibility and control before relying on them.

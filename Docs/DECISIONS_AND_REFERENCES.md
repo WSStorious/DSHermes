@@ -9,7 +9,7 @@ Registre préparatoire. Voir la [roadmap](ROADMAP.md) pour les décisions de jal
 | Création de DSHermes | Décidée après DIAG ; G0 validé |
 | Modularité, API, observabilité, configuration, interopérabilité et extensibilité | [Six principes validés](VISION.md) |
 | Séparation projet/profil/conversation | Retenu comme vision |
-| Développement propre plutôt que reprise intégrale | Préférence, pas un choix d’architecture définitif |
+| Realization strategy | Open until both independent DSH adaptation and greenfield development are qualified at G3. |
 | Rust en priorité, particulièrement pour le cœur | Préférence forte, répartition non définie |
 | IPC pour les frontières externes justifiées | Retenu comme mécanisme possible |
 | FFI / ABI C | Alternative non éliminée, non requise |
@@ -27,7 +27,7 @@ Registre préparatoire. Voir la [roadmap](ROADMAP.md) pour les décisions de jal
 | Loop-Harness | Runtime Rust, séparation des crates et clients | Support Windows natif non établi ; coût de compréhension et de reprise |
 | Développement propre | Maîtrise des responsabilités et des contrats | Charge de conception, implémentation et validation initiales |
 
-Le classement chiffré exploratoire de la discussion n'est pas reconduit : ses notes n'étaient pas mesurées et la charge humaine de supervision était insuffisamment représentée. La préférence pour un développement propre repose sur le risque de portage, de reprise et de dérive architecturale, non sur une estimation démontrée de durée.
+The exploratory ranking and earlier greenfield preference are superseded. No measured cost advantage was established. Compare both options under the [roadmap](ROADMAP.md), including actual supervision and maintenance work.
 
 ## Références de travail
 

@@ -72,6 +72,6 @@ The pilot naming a target does not by itself authorize access. Defaulting to the
 ### Revisit before closure
 
 - **U09:** projectless missions, interruption failures and unfinished assignments after a deletion request.
-- **U09 / G1.3:** artifact and target access, denial feedback and the handling of specific grants within the U08 baseline.
+- **U09 inventory / post-G3 design:** artifact and target access, denial feedback and the handling of specific grants within the U08 baseline.
 - **U09:** target selection, nested delegation, moves during active work, concurrency and integration of results.
 - **U15:** retention, cleanup, access to past artifacts and preservation of evidence before deletion.

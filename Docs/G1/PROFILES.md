@@ -59,7 +59,7 @@ Bundled skills may be disabled but not deleted. Before deleting a user skill, sh
 - **U12/U14/U15:** diagnostics and retention of technical results; reset confirmation and shortcuts; cleanup and orphaned resources.
 - **G2/G3:** evaluate how to preserve effective content during execution. Prefer direct shared-library use. If necessary, consider synchronized derived copies of required skills only, never a second editable source of truth. Compare synchronization and invalidation costs. Silent worker chats, identifier mappings and version pinning are not requirements.
 
-## G1.5 — Coverage scenarios
+## G1.3 — Coverage scenarios
 
 1. Clone a customized Default into five agents, create a blank sixth, then restore Default with a missing bundled skill. Check independence and the warning.
 2. Recover from a profile-induced loop: stop, correct instructions, reset with a suspended queue, repeat the same question. Verify fresh instructions, no replay, retained history and selective diagnostic retrieval.

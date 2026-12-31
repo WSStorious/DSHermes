@@ -55,7 +55,7 @@ Commit, push and pull controls are low priority. A subtree filter on a diff does
 | U10 | Prevent scheduled work in hidden projects from escaping user attention. |
 | U14 | Review Git action controls and make branch-wide consequences clear. |
 
-## G1.5 coverage scenarios
+## G1.3 coverage scenarios
 
 1. A reviewer rooted at `EFT/` compares `Mod_X/` and `Mod_Y/` under the parent instructions only. A chat rooted at `Mod_X/` uses only its own instructions and gains no sibling access by nesting.
 2. Add a game directory on another drive. Check read-only access, explicit write access and denial outside the selected directory. Disconnect that drive without losing its settings.
