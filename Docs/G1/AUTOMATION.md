@@ -16,7 +16,8 @@ Manual launch and scheduling suffice. No internal or external event triggers, re
 
 - [G1.1](EXTERNAL_CONSTRAINTS.md): scheduled execution requires an active runtime, not an open window. Explicit quit stops execution and scheduling. No external wake-up or automatic replay of interrupted work. This is not a first-increment commitment.
 - [U03](PROFILES.md): deleting a profile identifies affected tasks. Unless their configurations are also explicitly deleted, disable them and require manual reassignment before reactivation. Never silently substitute another profile.
-- [U08](PERMISSIONS.md) remains applicable. A working directory is not an implicit grant of additional rights. Detailed settings and presentation belong to U13/U14; data retention belongs to U15.
+- [U08](PERMISSIONS.md) applies to agents. An agent needing approval waits and notifies the user. A script running without an agent uses the executing account's OS permissions, not an agent mode. A directory selection grants no additional rights.
+- Show missed schedules in history after restart and allow manual launch. Do not replay automatically.
 
 ## G1.3 coverage
 

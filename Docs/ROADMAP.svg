@@ -36,7 +36,7 @@
 <rect x="175.0" y="94" width="570" height="78" rx="12" fill="#101b2c"/>
 <rect x="175.0" y="94" width="570" height="78" rx="12" fill="#4be1cb" fill-opacity=".055" stroke="#4be1cb" stroke-width="1.5"/>
 <text x="460" y="117.0" text-anchor="middle" fill="#4be1cb" font-size="18" font-weight="700">G1   •   Inventaire du produit fini</text>
-<text x="460" y="139.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">U01 à U10 validés  ·  Reprise à U11  ·  Jusqu’à U15</text>
+<text x="460" y="139.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">U01–U15 → Cahier des charges client → Réorganisation Git</text>
 <text x="460" y="161.0" text-anchor="middle" fill="#d7e1ef" font-size="16" font-weight="400">Cas d’utilisation UML → couverture → validation</text>
 <rect x="175.0" y="204" width="570" height="86" rx="12" fill="#101b2c"/>
 <rect x="175.0" y="204" width="570" height="86" rx="12" fill="#93a9c5" fill-opacity=".055" stroke="#93a9c5" stroke-width="1.5"/>

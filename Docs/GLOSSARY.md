@@ -42,6 +42,8 @@ Use this guide to resolve ambiguous terms. Linked domain decisions take preceden
 | Direct specialist mission | One assignment outside Kanban. The pilot can follow up after the report. |
 | Kanban mission | One objective organized into cards with dependencies and validation. A target does not establish project membership or permissions. |
 | Automation | A centrally managed task or model-free command with an optional working directory, not a project association. |
+| Model-free script | A command executed under OS account rights without an agent permission mode. |
+| Conversation export | A readable user-selected record, not inference context transfer, diagnostic export or a restorable backup. |
 | Connection | Configured route to an inference source. Its identity is distinct from a display name or an engine-reported provider ID. |
 | Model selection | Model identifier resolved within its source and connection, not a bare display name or an account. |
 | Context | Material available to the model for one request, distinct from recorded history and cumulative usage. |

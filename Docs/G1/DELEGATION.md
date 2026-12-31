@@ -10,7 +10,9 @@
 
 ## U09.2–6 — Specialists outside Kanban
 
-The user may designate the target profile or let the pilot choose. Only **one specialized mission at a time across profiles** outside Kanban. This does not limit parallel subagents. The pilot can work on other tasks and the user can keep talking to the pilot meanwhile.
+The user may designate the target profile or let the pilot choose. Only **one specialized mission at a time per conversation** outside Kanban, across profiles. This does not limit parallel subagents. The pilot can work on other tasks and the user can keep talking to the pilot meanwhile.
+
+Wait for completion or explicitly stop delegated work before archiving, deleting or moving its conversation, including between pilot turns. Never use delegation to circumvent refusal. Pass explicit prohibitions to all relevant participants.
 
 The pilot waits for the report before exchanging further information with that specialist. Questions come back with the report. The pilot may then ask the same specialist to continue that mission using the previous work. This is distinct from live steering.
 

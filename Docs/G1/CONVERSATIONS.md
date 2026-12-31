@@ -14,14 +14,14 @@
 | Interaction | Expected behavior |
 | --- | --- |
 | Keyboard | Enter sends, Shift+Enter adds a line by default. Allow configuration. |
-| Large paste | Offer an attachment or an editable, collapsible block that preserves the text. Threshold open. |
+| Large paste | When pasted text exceeds the visible composer height, offer an attachment or an editable, collapsible block that preserves the text. |
 | Attachments | Accept clipboard paste, drag and drop, and file selection. Allow removal before sending. Preview agent-delivered attachments in chat; outgoing previews are not required. |
 | Incompatible input | Block submission until removal or a compatible model is selected. Distinguish unsupported input from unsupported format when known. Never silently change models or invoke auxiliary vision. |
 | Drafts | Keep text and attachments per chat across navigation and window closure while the runtime remains active. Persistence after quitting is not required. |
 | References | Use relative paths for workspace files. `@` references workers only; a mention does not dispatch a mission. Quote the selected passage rather than the whole message. |
 | URLs | Keep plain text unless the user explicitly requests retrieval. |
 | Controls | Provide provider, model, supported reasoning level, chat profile and permission mode selectors. Profile selection does not guarantee hot switching. Configure tools per profile, not per chat. |
-| Shortcuts | Keep context inspection, compaction and reset accessible. Review the utility of slash commands separately; their syntax and availability are not settled. |
+| Shortcuts | Keep context inspection, compaction and reset accessible. Offer slash commands with suggestions. Confirm context reset. |
 | Writing aids | Spelling suggestions without automatic replacement are low priority. Dictation and a reusable prompt library were not selected. |
 
 **Input recall is not a draft or an execution queue.** From an empty composer, Up/Down navigates the last three submissions in this chat while the runtime is active, including messages removed from the queue by Stop. Recall text only, not attachments. Preserve command and mention semantics; revalidate on submission. A deleted worker must not be silently replaced by a namesake. Recall never sends or executes anything.
@@ -62,10 +62,10 @@ Two separate low-priority actions preserve the original: branch from a selected 
 
 Archive manually, find archived chats via a filter and restore them. Only archive supports multiple selection. Block archive and deletion while the turn or queue is active. Deletion is permanent; there is no trash.
 
-1. **Delete chat:** delete history only and retain files. **Delete everything:** open the second dialog without deleting anything. **Cancel:** leave everything unchanged.
-2. **Open workspace:** inspect the individual chat directory without deleting anything. **Confirm deletion:** permanently delete history and the individual chat directory. **Cancel:** leave both intact.
+1. **Delete chat:** delete history and individual notes but retain workspace files. **Delete everything:** open the second dialog without deleting anything. **Cancel:** leave everything unchanged.
+2. **Open workspace:** inspect the individual chat directory without deleting anything. **Confirm deletion:** permanently delete history, individual notes and the individual chat directory. **Cancel:** leave everything intact.
 
-Never delete a project workspace through either dialog, even if it is the active workspace. U15 owns identification and cleanup of orphaned individual directories; no automatic cleanup was approved.
+Never delete profile notes or project workspaces through either dialog. Retained individual directories are eligible for [manual cleanup with preview](INVENTORY_U11_U15.md). [U09](DELEGATION.md) also blocks archive, deletion and moves during outstanding delegated work.
 
 ## Follow-up and coverage checks
 
