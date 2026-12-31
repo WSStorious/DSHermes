@@ -45,6 +45,8 @@ Blocking examples include exhausted quota, lost connectivity, an unresponsive lo
 
 ## U01.4 — Rewind, branch and duplicate
 
+Apply the [U07 lifecycle rules](TOOLS_AND_SKILLS.md#lifecycle-reconciliation) alongside these history rules, including Stop, reset, archive and deletion. Rewind retains only valid earlier working state; branching never transfers live execution or one-off approvals.
+
 **Rewind** retains the selected user question, removes later messages from history and active context, then reruns that question in the same conversation against the current workspace. No saved state snapshots, file rollback, response variants or automatic branch. Previous external effects remain; a rerun does not grant permission to repeat them.
 
 Two separate low-priority actions preserve the original: branch from a selected point or duplicate the full conversation. Neither action replays past operations.

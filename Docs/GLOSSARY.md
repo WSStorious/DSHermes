@@ -27,6 +27,9 @@ Use this guide to resolve ambiguous terms. Linked domain decisions take preceden
 - **Tool:** an operation exposed to the agent. Profile selection, current availability and effective permission are distinct.
 - **Skill:** reusable procedural guidance and optional resources, not authority to execute. A fork evolves independently.
 - **Temporary execution state:** reusable working data, distinct from chat history, memory and durable exports.
+- **TODO:** interactive progress list. Reordering and removal are user requests, not free-text editing.
+- **Plan:** collaborative strategy subject to review, not a permission mode.
+- **Goal:** explicitly requested persistent objective. When combined with a Plan it is the final step, not a competing loop.
 
 ## Execution — [U02](G1/PROJECTS.md), [U03](G1/PROFILES.md) and [U04](G1/PROVIDERS.md)
 

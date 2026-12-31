@@ -38,7 +38,7 @@ Attach optional additional folders, including on other drives. Each path has an 
 
 ## U02.5 — Optional Git integration
 
-Git integration is **off by default per project**. It does not initialize or synchronize repositories. Disabling it does not prevent authorized terminal use of Git. Show diffs for agent file edits independently of Git; these are not a repository-wide attribution mechanism.
+Git integration is **off by default per project**. It does not initialize or synchronize repositories. Disabling it does not prevent authorized terminal use of Git. Show [turn-grouped diffs](TOOLS_AND_SKILLS.md) for agent file edits independently of Git, with file list, added/removed line counts and per-file comparisons; these are not a repository-wide attribution mechanism.
 
 When enabled, detect the local repository and display its name, active branch, local change indicator and access to a line diff above the composer. Compare the working tree against `HEAD`, combining staged and unstaged changes, not against a remote branch. If the primary folder is a subtree, show repository identity but limit status and diff to that subtree. No network request is needed for this view.
 
