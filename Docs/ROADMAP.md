@@ -15,7 +15,7 @@ The decision to create DSHermes is settled. DIAG concluded that Hermes, as it st
 | Gate | Decision | Evidence expected |
 | --- | --- | --- |
 | G0 — Vision | Why build DSHermes? | User needs, initial constraints and guiding principles. |
-| G1 — Functional inventory | What should the finished product let the user do? | Validated capabilities, exclusions and coverage gaps. Not a delivery promise. |
+| G1 — Functional inventory | What should the finished product let the user do? | Validated inventory, exclusions, UML use cases and coverage evidence. Not a delivery promise. |
 | G2 — Comparative study | How do the two strategies compare on paper? | Comparable hypotheses and a paired test plan. No preferred solution. |
 | G3 — Qualification and verdict | Is either strategy sustainable in practice? | Experiments on both options, measured effort, uncertainties, risks and explicit user verdict. |
 
@@ -23,8 +23,8 @@ The decision to create DSHermes is settled. DIAG concluded that Hermes, as it st
 
 1. **G1.1 — Complete:** [External constraints](G1/EXTERNAL_CONSTRAINTS.md). Technical checks remain pending at G3.
 2. **G1.2 — Inventory:** compare Codex, DeepSeek Harness and Hermes to identify desired user-facing capabilities, not feature parity. Keep existing decisions. Do not elicit detailed policies, implementation choices or release priorities. Record unresolved details for evidence review or later design.
-3. **G1.3 — Coverage:** use representative workdays to find missing capabilities or duplication. Existing scenarios are prompts for coverage, not a requirement to settle every interaction now.
-4. **G1.4 — Verdict:** submit the inventory to the user. Acceptance neither selects a strategy nor authorizes experiments or implementation.
+3. **G1.3 — [UML use case modeling and functional coverage](G1/USE_CASES/README.md):** after U15, identify actors and interactions, group capabilities by goal and model relationships and dependencies. Document nominal, alternative and failure scenarios. Use representative workdays to uncover gaps, duplication and contradictions. Deliver editable PlantUML diagrams with SVG renders, case descriptions, bidirectional traceability and an open-questions register. Keep this independent of architecture and implementation strategy.
+4. **G1.4 — Verdict:** require explicit user validation of the G1.3 deliverables before requesting closure of G1. No transition to G2 before both validations. Acceptance neither selects a strategy nor authorizes experiments or implementation.
 
 **Checkpoint:** [U01 — Conversations](G1/CONVERSATIONS.md), [U02 — Projects and workspaces](G1/PROJECTS.md), [U03 — Agent profiles](G1/PROFILES.md), [U04 — Providers and models](G1/PROVIDERS.md), [U05 — Instructions](G1/INSTRUCTIONS.md), [U06 — Context and memory](G1/CONTEXT_AND_MEMORY.md), [U07 — Tools and skills](G1/TOOLS_AND_SKILLS.md) and [U08 — Permissions](G1/PERMISSIONS.md) closed for inventory. Next: U09 — Delegation and orchestration. See the [glossary](GLOSSARY.md). The [profile and workspace study](G1/PROFILES_AND_WORKSPACES.md) remains OPEN / PARTIAL. Revisit mission targets in U09 and orphaned directories in U15.
 
