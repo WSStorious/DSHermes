@@ -1,0 +1,5 @@
+# Evidence to qualify — no strategy selected
+
+- **G2:** compare both options under the same workflows. The [initial architecture sketch](../../../old/baseline-e058b9c/Docs/ARCHITECTURE.md) and [alternatives](../../../old/baseline-e058b9c/Docs/DECISIONS_AND_REFERENCES.md) are hypotheses, not a mandated component list.
+- **G3:** measure actual human supervision, correction and maintenance effort alongside implementation cost. Check [external dependencies](../External_Constraints/README.md). For [compaction](../../../old/baseline-e058b9c/Docs/G1/COMPACTION_EVIDENCE.md), distinguish advertised capability, requested behavior, observed result and confirmed event. Do not assume thresholds or protocol compatibility. Check interruption, file protection and isolation limits across commands and tools.
+- **Selected branch only:** reconcile the independent Harness Engineering survey with retained needs. Review [early engineering proposals](../../../old/baseline-e058b9c/Docs/ENGINEERING_AND_VALIDATION.md) before adopting any process. Keep [preliminary scope](../../../old/baseline-e058b9c/Docs/FUNCTIONAL_SCOPE.md) for historical rationale; later user decisions prevail.
