@@ -25,8 +25,8 @@ The decision to create DSHermes is settled. DIAG concluded that Hermes, as it st
 | --- | --- | --- |
 | G1.1 | [External constraints](../04_Studies/External_Constraints/README.md) | Framing complete; evidence pending G3. |
 | G1.2 | [Inventory U01–U15](../04_Studies/Functional_Inventory/README.md) and [client brief](../../CDC/EN/DSHermes-CDC-Client-EN.md) | Reviewed. Not a commitment to ship all capabilities at once. |
-| G1.3 | [Requirements register](../02_Requirements/TRACEABILITY.md) | Next. Trace functional needs, quality objectives and constraints. Separate observable criteria. No implementation policy. |
-| G1.4 | [UML and coverage](../03_Functional_Analysis/EN/README.md) | After register review. Obtain explicit user validation of all deliverables. |
+| G1.3 | [Requirements register](../02_Requirements/TRACEABILITY.md) | Approved: 319 FR, 44 QR, 9 CON. No implementation authorization. |
+| G1.4 | [UML and coverage](../03_Functional_Analysis/EN/README.md) | Next. Obtain explicit user validation of all deliverables. |
 | G1.5 | General functional specifications (SFG) | After validated UML, describe expected product behavior across workflows, exceptions and shared rules. Trace to requirements and use cases. Keep both strategies open. |
 | G1.6 | Overall verdict | The user reviews the SFG, coverage and unresolved gaps and decides whether G1 may close. Only then proceed to G2. |
 

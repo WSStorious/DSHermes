@@ -1,6 +1,6 @@
 # G1.4 — UML use cases and functional coverage
 
-**Planned, not started.** Begin after review of the G1.3 requirements register. This directory is the single home for the model. The user must validate the deliverables before the [G1.5 general functional specifications and G1.6 verdict](../../01_Project/ROADMAP.md) and any transition to G2. Approval of this organization is not approval of the future model.
+**Ready for modeling.** Start from the [approved G1.3 register](../../02_Requirements/TRACEABILITY.md). This directory is the single home for the model. The user must validate the deliverables before the [G1.5 general functional specifications and G1.6 verdict](../../01_Project/ROADMAP.md) and any transition to G2. Approval of this organization is not approval of the future model.
 
 ## Scope
 

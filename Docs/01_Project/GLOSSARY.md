@@ -2,6 +2,12 @@
 
 Use this guide to resolve ambiguous terms. Linked domain decisions take precedence. Add distinctions at checkpoints when confusion could change behavior.
 
+## Requirements and evidence
+
+- **Direct link:** a capability addresses part or all of an explicit client item. **Refinement:** a supporting rule or exception derived from inventory decisions. Neither proves satisfaction.
+- **Register approval:** acceptance of the requirements baseline, not validation of the UML model, product verification or authorization to implement.
+- **Suspension vs abandonment:** a suspended Kanban mission retains the pilot conversation protections of FR-U09-005. Abandonment ends that mission; stopping one card is not abandonment.
+
 ## Authority — [U05](../../old/baseline-e058b9c/Docs/G1/INSTRUCTIONS.md) and [U03](../../old/baseline-e058b9c/Docs/G1/PROFILES.md)
 
 | Term | Meaning |
