@@ -1,6 +1,6 @@
 # G1.4 — UML use cases and functional coverage
 
-**Planned, not started.** Begin after review of the G1.3 requirements register. This directory is the single home for the model. The user must validate the deliverables before the [G1.5 verdict](../../01_Project/ROADMAP.md) and any transition to G2. Approval of this organization is not approval of the future model.
+**Planned, not started.** Begin after review of the G1.3 requirements register. This directory is the single home for the model. The user must validate the deliverables before the [G1.5 general functional specifications and G1.6 verdict](../../01_Project/ROADMAP.md) and any transition to G2. Approval of this organization is not approval of the future model.
 
 ## Scope
 
@@ -22,6 +22,6 @@ Describe what external actors achieve with DSHermes. Define the system boundary 
 2. For each case record ID, goal, actors, trigger, preconditions, nominal flow, relevant alternatives and failures, observable outcomes, relationships and inventory references. Use UML include, extend or generalization only where their semantics apply. Record other dependencies in prose.
 3. Walk representative workdays and retained G1 scenarios. Trace every in-scope capability to a case or an explicit gap. Trace every case back to inventory evidence or flag a proposed addition. Keep exclusions distinct from omissions.
 4. Check diagram sources against SVG renders, identifiers, links and both directions of the mapping. Resolve material contradictions with the user or document explicit deferrals without silently changing validated requirements.
-5. Present all deliverables for explicit user validation. Record the verdict and any remaining limits before requesting G1.5 closure. Validation does not authorize implementation.
+5. Present all deliverables for explicit user validation. Record the verdict and any remaining limits before drafting the G1.5 SFG. Validation does not authorize implementation.
 
 English is the source. French counterparts are created only on request and reuse the English IDs. Include separate scenarios for subagent and specialist permissions, refusal and explicit prohibitions.

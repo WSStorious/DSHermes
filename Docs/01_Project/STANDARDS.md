@@ -14,6 +14,6 @@ Apply these references to the relevant work products throughout the [roadmap](RO
 
 ## Application order
 
-The approved bilingual client brief is the statement of need. G1.3 turns its needs and inventory decisions into independently verifiable requirements. G1.4 relates these to user goals and scenarios. Track gaps and exceptions before G1.5. Link design and test evidence later, without making solution choices part of the client request.
+The approved bilingual client brief is the statement of need. G1.3 turns its needs and inventory decisions into independently verifiable requirements. G1.4 relates these to user goals and scenarios. G1.5 consolidates general functional specifications (SFG) before the G1.6 verdict. Detailed specifications (SFD) follow G3 by change block or release. Link design and test evidence later, without making solution choices part of the client request.
 
 Use the [ISO catalogue](https://www.iso.org/standards.html) and OMG publications as primary sources. A reference list alone does not establish conformity.

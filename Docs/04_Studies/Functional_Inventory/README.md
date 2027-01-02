@@ -1,6 +1,6 @@
 # Functional inventory — consolidated decisions
 
-G1.2 complete. The [English brief](../../../CDC/EN/DSHermes-CDC-EN.md) expresses user goals. This synthesis preserves the boundaries needed to interpret them. Each heading links to immutable decision evidence, not a second active specification. Carry every detailed choice, exception, alternative and pending check into G1.3 review; omission from a summary is not rejection.
+G1.2 complete. The [English brief](../../../CDC/EN/DSHermes-CDC-Client-EN.md) expresses user goals. This synthesis preserves the boundaries needed to interpret them. Each heading links to immutable decision evidence, not a second active specification. Carry every detailed choice, exception, alternative and pending check into G1.3 review; omission from a summary is not rejection.
 
 ## [U01 — Conversations](../../../old/baseline-e058b9c/Docs/G1/CONVERSATIONS.md)
 

@@ -1,8 +1,8 @@
 # G1.3 — Requirements register preparation
 
-**Not a completed coverage claim.** Start from the [client brief](../../CDC/EN/DSHermes-CDC-EN.md) and [reviewed inventory](../04_Studies/Functional_Inventory/README.md). Do not treat the [superseded draft](../../old/baseline-e058b9c/Docs/CLIENT_REQUIREMENTS.md) as approved requirements. Its FR identifiers do not identify paragraphs of the final brief.
+**Not a completed coverage claim.** Start from the [client brief](../../CDC/EN/DSHermes-CDC-Client-EN.md) and [reviewed inventory](../04_Studies/Functional_Inventory/README.md). Do not treat the [superseded draft](../../old/baseline-e058b9c/Docs/CLIENT_REQUIREMENTS.md) as approved requirements. Its FR identifiers do not identify paragraphs of the final brief.
 
-For each need record a stable ID, source section and item, inventory reference, actor, observable outcome, independently checkable criteria, status and unresolved dependencies. Separate Functional, Quality and Constraints records when populated. No invented measurements. Record decisions excluded, superseded or deferred with rationale. Check both directions including requirements absent from the short brief. G1.4 adds use case links; later gates add design and verification evidence.
+For each need record a stable ID, source section and item, inventory reference, actor, observable outcome, independently checkable criteria, status and unresolved dependencies. Separate Functional, Quality and Constraints records when populated. No invented measurements. Record decisions excluded, superseded or deferred with rationale. Check both directions including requirements absent from the short brief. G1.4 adds use case links; G1.5 traces general behavior to these cases and requirements; later gates add design and verification evidence.
 
 | Inventory domain | Source for extraction | Coverage status |
 | --- | --- | --- |

@@ -24,12 +24,13 @@ The decision to create DSHermes is settled. DIAG concluded that Hermes, as it st
 | Step | Deliverable | Status |
 | --- | --- | --- |
 | G1.1 | [External constraints](../04_Studies/External_Constraints/README.md) | Framing complete; evidence pending G3. |
-| G1.2 | [Inventory U01–U15](../04_Studies/Functional_Inventory/README.md) and [client brief](../../CDC/EN/DSHermes-CDC-EN.md) | Reviewed. Not a commitment to ship all capabilities at once. |
+| G1.2 | [Inventory U01–U15](../04_Studies/Functional_Inventory/README.md) and [client brief](../../CDC/EN/DSHermes-CDC-Client-EN.md) | Reviewed. Not a commitment to ship all capabilities at once. |
 | G1.3 | [Requirements register](../02_Requirements/TRACEABILITY.md) | Next. Trace functional needs, quality objectives and constraints. Separate observable criteria. No implementation policy. |
 | G1.4 | [UML and coverage](../03_Functional_Analysis/EN/README.md) | After register review. Obtain explicit user validation of all deliverables. |
-| G1.5 | Overall verdict | The user decides whether G1 may close. Only then proceed to G2. |
+| G1.5 | General functional specifications (SFG) | After validated UML, describe expected product behavior across workflows, exceptions and shared rules. Trace to requirements and use cases. Keep both strategies open. |
+| G1.6 | Overall verdict | The user reviews the SFG, coverage and unresolved gaps and decides whether G1 may close. Only then proceed to G2. |
 
-Apply the [standards baseline](STANDARDS.md). English is authoritative. Translate CDC or UML into French only on request, preserving identifiers. Historical G1.3 UML and G1.4 verdict references mean G1.4 and G1.5 respectively today.
+Apply the [standards baseline](STANDARDS.md). English is authoritative. Translate CDC or UML into French only on request, preserving identifiers. The client brief states needs. G1.5 SFG provide a common behavioral baseline for G2 comparison and G3 qualification. Detailed functional specifications (SFD) follow the strategy decision, before technical design. Use `CDC/{EN,FR}/DSHermes-{CDC-Client,SFG,SFD}-{language}` with block or release identifiers for SFD. Historical UML and verdict numbering is superseded by this table.
 
 At each checkpoint, reconcile decisions and explicit deferrals with the issue and Board, check references and repository state, and verify any authorized publication. A missing answer is not approval.
 
@@ -55,7 +56,7 @@ The user may select A or B, request further evidence, or find neither viable and
 2. **A/G4.2 — Reconciliation:** only after the survey, map the evidence to the inventory in light of the retained DSH baseline and proposed changes. Identify support, omissions, contradictions, risks and potential revisions. No automatic changes to accepted needs.
 **A/G5 — Repeat for each change block:**
 
-1. Specify the gap, scope and acceptance criteria.
+1. Write the SFD for this change block after gap analysis. Specify affected behavior, exceptions and acceptance criteria; reference verified unchanged behavior rather than rewriting it.
 2. Iterate technical design ↔ ergonomics where relevant. Check dependencies and validate the design against shared constraints.
 3. Obtain explicit user authorization for this block before implementation.
 4. Implement, independently verify and run regression checks. Correct and recheck failures. Obtain acceptance and integrate.
@@ -63,7 +64,7 @@ The user may select A or B, request further evidence, or find neither viable and
 
 ## B — Greenfield: iterate by release
 
-- **B/G4 — Functional specification:** bound the first useful version, then specify its workflows, interactions, limits and acceptance criteria. Do not specify the entire future product up front.
+- **B/G4 — Detailed functional specifications (SFD) per release:** before B/G5 and B/G6, bound the next useful version, then specify its workflows, interactions, limits and acceptance criteria. Do not specify the entire future product up front.
   1. **B/G4.1 — Harness Engineering survey:** prepare an extensive, sourced reference independent of DSHermes. Cover tools, context, feedback and execution loops, orchestration, evaluation, reliability, limitations and antipatterns. Compare research, vendor publications, other open-source harnesses and field reports. Separate established practice, emerging approaches, experiments and disputed claims.
   2. **B/G4.2 — Reconciliation:** only after the survey, map the evidence to the inventory in light of the greenfield design and first release. Identify support, omissions, contradictions, risks and potential revisions. No automatic changes to accepted needs.
 - **B/G5 ↔ B/G6 — Architecture and user experience:** design foundations, contracts, data ownership and security alongside user journeys and prototypes. Either discipline may reopen a decision in the other. Validate both outputs, not a one-way handoff.

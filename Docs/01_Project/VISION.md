@@ -4,4 +4,4 @@ A personal Windows application for everyday questions and long-running work with
 
 A basic conversation needs no project, delegation or manual workspace setup. More demanding assignments may use specialists, persistent project conventions, tools and scheduled work. Preserve existing files, user control of disclosure and costs, and the difference between authorizing work and accepting results.
 
-The [client brief](../../CDC/EN/DSHermes-CDC-EN.md) states the desired outcome. The [roadmap](ROADMAP.md) preserves the G0 verdict and initial constraints. Previous products informed discovery; neither feature parity nor a specific architecture is required. [Original rationale](../../old/baseline-e058b9c/Docs/VISION.md).
+The [client brief](../../CDC/EN/DSHermes-CDC-Client-EN.md) states the desired outcome. The [roadmap](ROADMAP.md) preserves the G0 verdict and initial constraints. Previous products informed discovery; neither feature parity nor a specific architecture is required. [Original rationale](../../old/baseline-e058b9c/Docs/VISION.md).
